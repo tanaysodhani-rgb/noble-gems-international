@@ -20,12 +20,15 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
 
 <body>
 
-  <!-- HEADER -->
+  <!-- =====================================
+       HEADER
+  ====================================== -->
+
   <header class="hero" id="top">
 
     <nav class="navbar" aria-label="Main navigation">
@@ -47,15 +50,45 @@
 
         </a>
 
+        <!-- MOBILE ONLY MENU BUTTON -->
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Open navigation menu"
+          aria-controls="primaryNavigation"
+          aria-expanded="false">
+
+          <svg
+            viewBox="0 0 24 24"
+            width="25"
+            height="25"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round">
+
+            <path d="M4 7h16"/>
+            <path d="M4 12h16"/>
+            <path d="M4 17h16"/>
+
+          </svg>
+
+        </button>
+
       </div>
 
-      <div class="nav-links">
+
+      <div class="nav-links" id="primaryNavigation">
+
         <a href="#about">About</a>
         <a href="#diamonds">Diamonds</a>
         <a href="#certifications">Certification</a>
         <a href="#request">Request</a>
         <a href="#offices">Our Network</a>
         <a href="#contact" class="nav-button">Contact Us</a>
+
       </div>
 
     </nav>
@@ -124,7 +157,10 @@
   </header>
 
 
-  <!-- MOVING BRAND STRIP -->
+  <!-- =====================================
+       MOVING BRAND STRIP
+  ====================================== -->
+
   <div class="ticker">
 
     <div class="ticker-track">
@@ -163,10 +199,13 @@
   <main>
 
 
-    <!-- ABOUT US -->
+    <!-- =====================================
+         ABOUT US
+    ====================================== -->
+
     <section id="about" class="section about-section">
 
-      <div class="section-heading">
+      <div class="section-heading reveal">
 
         <p class="eyebrow">01 / ABOUT US</p>
 
@@ -182,7 +221,7 @@
       </div>
 
 
-      <div class="section-text">
+      <div class="section-text reveal">
 
         <p>
           Noble Gems International Co., Ltd. was incorporated in
@@ -210,31 +249,39 @@
 
 
 
-    <!-- DIAMOND RANGE -->
+    <!-- =====================================
+         DIAMOND RANGE
+    ====================================== -->
+
     <section id="diamonds" class="diamonds-section">
 
       <div class="section-inner">
 
-        <p class="eyebrow">02 / OUR DIAMONDS</p>
+        <div class="reveal">
 
-        <h2>
-          Exceptional selection.
-          <span class="heading-accent">
-            Individual requirements.
-          </span>
-        </h2>
+          <p class="eyebrow">02 / OUR DIAMONDS</p>
 
-        <p class="section-intro">
-          Natural diamonds in selected shapes, sizes, colors,
-          and clarities.
-        </p>
+          <h2>
+            Exceptional selection.
+            <span class="heading-accent">
+              Individual requirements.
+            </span>
+          </h2>
+
+          <p class="section-intro">
+            Natural diamonds in selected shapes, sizes, colors,
+            and clarities.
+          </p>
+
+        </div>
 
 
         <div class="diamond-grid">
 
 
           <!-- ROUND DIAMONDS -->
-          <article class="diamond-card round-card">
+
+          <article class="diamond-card round-card reveal">
 
             <div class="diamond-card-content">
 
@@ -253,12 +300,22 @@
                 market availability.
               </p>
 
+
               <div class="round-diamond-image">
 
-                <img
-                  src="round.jpg"
-                  alt="Round brilliant natural diamond"
-                  loading="lazy">
+                <button
+                  type="button"
+                  class="diamond-zoom-trigger"
+                  data-diamond-image="round.jpg"
+                  data-diamond-name="Round Diamond"
+                  aria-label="Enlarge Round Diamond">
+
+                  <img
+                    src="round.jpg"
+                    alt="Round brilliant natural diamond"
+                    loading="lazy">
+
+                </button>
 
               </div>
 
@@ -269,7 +326,8 @@
 
 
           <!-- FANCY SHAPE DIAMONDS -->
-          <article class="diamond-card fancy-card">
+
+          <article class="diamond-card fancy-card reveal">
 
             <div class="diamond-card-content">
 
@@ -280,6 +338,7 @@
                 <span class="card-number">02</span>
 
               </div>
+
 
               <p>
                 We source
@@ -293,17 +352,29 @@
               </p>
 
 
-              <!-- NINE FANCY SHAPE IMAGES -->
+              <!-- INTERACTIVE 3 x 3 GALLERY -->
+
               <div class="fancy-image-row">
 
 
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="long-radiant.jpg"
-                      alt="Long radiant cut natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="long-radiant.jpg"
+                      data-diamond-name="Radiant Diamond"
+                      aria-label="Enlarge Radiant Diamond">
+
+                      <img
+                        src="long-radiant.jpg"
+                        alt="Long radiant cut natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Radiant</figcaption>
@@ -311,13 +382,25 @@
                 </figure>
 
 
+
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="princess.jpg"
-                      alt="Princess cut natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="princess.jpg"
+                      data-diamond-name="Princess Diamond"
+                      aria-label="Enlarge Princess Diamond">
+
+                      <img
+                        src="princess.jpg"
+                        alt="Princess cut natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Princess</figcaption>
@@ -325,13 +408,25 @@
                 </figure>
 
 
+
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="emerald.jpg"
-                      alt="Emerald cut natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="emerald.jpg"
+                      data-diamond-name="Emerald Diamond"
+                      aria-label="Enlarge Emerald Diamond">
+
+                      <img
+                        src="emerald.jpg"
+                        alt="Emerald cut natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Emerald</figcaption>
@@ -339,13 +434,25 @@
                 </figure>
 
 
+
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="heart.jpg"
-                      alt="Heart shape natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="heart.jpg"
+                      data-diamond-name="Heart Diamond"
+                      aria-label="Enlarge Heart Diamond">
+
+                      <img
+                        src="heart.jpg"
+                        alt="Heart shape natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Heart</figcaption>
@@ -353,13 +460,25 @@
                 </figure>
 
 
+
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="oval.jpg"
-                      alt="Oval cut natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="oval.jpg"
+                      data-diamond-name="Oval Diamond"
+                      aria-label="Enlarge Oval Diamond">
+
+                      <img
+                        src="oval.jpg"
+                        alt="Oval cut natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Oval</figcaption>
@@ -367,13 +486,25 @@
                 </figure>
 
 
+
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="mark.jpg"
-                      alt="Marquise cut natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="mark.jpg"
+                      data-diamond-name="Marquise Diamond"
+                      aria-label="Enlarge Marquise Diamond">
+
+                      <img
+                        src="mark.jpg"
+                        alt="Marquise cut natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Marquise</figcaption>
@@ -381,13 +512,25 @@
                 </figure>
 
 
+
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="pear.jpg"
-                      alt="Pear shape natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="pear.jpg"
+                      data-diamond-name="Pear Diamond"
+                      aria-label="Enlarge Pear Diamond">
+
+                      <img
+                        src="pear.jpg"
+                        alt="Pear shape natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Pear</figcaption>
@@ -395,13 +538,25 @@
                 </figure>
 
 
+
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="cushion.jpg"
-                      alt="Cushion cut natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="cushion.jpg"
+                      data-diamond-name="Cushion Diamond"
+                      aria-label="Enlarge Cushion Diamond">
+
+                      <img
+                        src="cushion.jpg"
+                        alt="Cushion cut natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Cushion</figcaption>
@@ -409,13 +564,25 @@
                 </figure>
 
 
+
                 <figure class="fancy-image">
 
                   <div class="fancy-image-frame">
-                    <img
-                      src="sq-emerald.jpg"
-                      alt="Square emerald cut natural diamond"
-                      loading="lazy">
+
+                    <button
+                      type="button"
+                      class="diamond-zoom-trigger"
+                      data-diamond-image="sq-emerald.jpg"
+                      data-diamond-name="Square Emerald Diamond"
+                      aria-label="Enlarge Square Emerald Diamond">
+
+                      <img
+                        src="sq-emerald.jpg"
+                        alt="Square emerald cut natural diamond"
+                        loading="lazy">
+
+                    </button>
+
                   </div>
 
                   <figcaption>Square Emerald</figcaption>
@@ -434,7 +601,8 @@
 
 
         <!-- SPECIFIC REQUIREMENTS -->
-        <div class="specific-requirement-text">
+
+        <div class="specific-requirement-text reveal">
 
           <div class="gold-line"></div>
 
@@ -474,33 +642,41 @@
 
 
 
-    <!-- CERTIFICATION -->
+    <!-- =====================================
+         CERTIFICATION
+    ====================================== -->
+
     <section id="certifications" class="section certification-section">
 
-      <p class="eyebrow">03 / CERTIFICATION</p>
+      <div class="reveal">
 
-      <h2>
-        Independent grading.
-        <span class="heading-accent">
-          Greater confidence.
-        </span>
-      </h2>
+        <p class="eyebrow">03 / CERTIFICATION</p>
 
-      <p class="section-intro">
-        Natural diamonds accompanied by grading reports from
-        internationally recognized gemological laboratories
-        can be sourced upon request, subject to availability.
+        <h2>
+          Independent grading.
+          <span class="heading-accent">
+            Greater confidence.
+          </span>
+        </h2>
 
-        Independent reports provide documented information
-        about a diamond's characteristics.
-      </p>
+        <p class="section-intro">
+          Natural diamonds accompanied by grading reports from
+          internationally recognized gemological laboratories
+          can be sourced upon request, subject to availability.
+
+          Independent reports provide documented information
+          about a diamond's characteristics.
+        </p>
+
+      </div>
 
 
       <div class="cert-grid">
 
 
         <!-- GIA -->
-        <article class="cert-card">
+
+        <article class="cert-card reveal">
 
           <span class="cert-index">
             01 / GEMOLOGICAL LABORATORY
@@ -537,7 +713,8 @@
 
 
         <!-- HRD -->
-        <article class="cert-card">
+
+        <article class="cert-card reveal">
 
           <span class="cert-index">
             02 / GEMOLOGICAL LABORATORY
@@ -575,7 +752,8 @@
 
 
         <!-- IGI -->
-        <article class="cert-card">
+
+        <article class="cert-card reveal">
 
           <span class="cert-index">
             03 / GEMOLOGICAL LABORATORY
@@ -610,12 +788,14 @@
 
         </article>
 
+
       </div>
 
 
 
       <!-- GRADING EXPLANATION -->
-      <div class="cert-information">
+
+      <div class="cert-information reveal">
 
         <div class="cert-information-heading">
 
@@ -670,12 +850,16 @@
 
 
 
-    <!-- DIAMOND REQUEST -->
+    <!-- =====================================
+         DIAMOND REQUEST
+         ORIGINAL FREE-TEXT FIELDS PRESERVED
+    ====================================== -->
+
     <section id="request" class="request-section">
 
       <div class="section-inner request-layout">
 
-        <div class="request-intro">
+        <div class="request-intro reveal">
 
           <p class="eyebrow">
             04 / DIAMOND ENQUIRIES
@@ -713,7 +897,7 @@
           name="diamond-request"
           method="POST"
           data-netlify="true"
-          class="request-form">
+          class="request-form reveal">
 
           <input
             type="hidden"
@@ -851,27 +1035,34 @@
 
 
 
-    <!-- OUR NETWORK -->
+    <!-- =====================================
+         OUR NETWORK
+    ====================================== -->
+
     <section id="offices" class="offices-section">
 
       <div class="section-inner">
 
-        <p class="eyebrow">
-          05 / OUR NETWORK
-        </p>
+        <div class="reveal">
 
-        <h2>
-          Bangkok.
-          <span class="heading-accent">
-            Jaipur. Mumbai.
-          </span>
-        </h2>
+          <p class="eyebrow">
+            05 / OUR NETWORK
+          </p>
+
+          <h2>
+            Bangkok.
+            <span class="heading-accent">
+              Jaipur. Mumbai.
+            </span>
+          </h2>
+
+        </div>
 
 
         <div class="office-layout">
 
 
-          <div class="office-panel">
+          <div class="office-panel reveal">
 
             <p class="office-label">
               OUR MAIN OFFICE
@@ -915,7 +1106,7 @@
           <div class="approach-grid">
 
 
-            <div class="approach-card">
+            <div class="approach-card reveal">
 
               <span class="approach-number">01</span>
 
@@ -931,7 +1122,7 @@
 
 
 
-            <div class="approach-card">
+            <div class="approach-card reveal">
 
               <span class="approach-number">02</span>
 
@@ -947,7 +1138,7 @@
 
 
 
-            <div class="approach-card">
+            <div class="approach-card reveal">
 
               <span class="approach-number">03</span>
 
@@ -972,10 +1163,14 @@
 
 
 
-    <!-- BRAND QUOTE: DECORATIVE QUOTATION MARK REMOVED -->
+    <!-- =====================================
+         BRAND QUOTE
+         NO DECORATIVE QUOTATION MARK
+    ====================================== -->
+
     <section class="quote-section">
 
-      <div class="quote-inner">
+      <div class="quote-inner reveal">
 
         <p>
           Rarity is found in the stone.
@@ -996,29 +1191,36 @@
 
 
 
-    <!-- ADDITIONAL SOURCING -->
+    <!-- =====================================
+         ADDITIONAL SOURCING
+    ====================================== -->
+
     <section class="section additional-section">
 
-      <p class="eyebrow">
-        06 / ADDITIONAL SOURCING
-      </p>
+      <div class="reveal">
 
-      <h2>
-        50 years of family expertise across
-        <span class="heading-accent">
-          diamonds, colored stones, pearls, and fine jewelry.
-        </span>
-      </h2>
+        <p class="eyebrow">
+          06 / ADDITIONAL SOURCING
+        </p>
 
-      <p class="network-intro">
-        While Noble Gems International Co., Ltd. remains
-        focused primarily on diamonds, our wider family
-        network supports selected sourcing across
-        <strong>Colored Stones</strong>,
-        <strong>Diamonds</strong>,
-        <strong>Pearls</strong>,
-        and <strong>Fine Jewelry</strong>.
-      </p>
+        <h2>
+          50 years of family expertise across
+          <span class="heading-accent">
+            diamonds, colored stones, pearls, and fine jewelry.
+          </span>
+        </h2>
+
+        <p class="network-intro">
+          While Noble Gems International Co., Ltd. remains
+          focused primarily on diamonds, our wider family
+          network supports selected sourcing across
+          <strong>Colored Stones</strong>,
+          <strong>Diamonds</strong>,
+          <strong>Pearls</strong>,
+          and <strong>Fine Jewelry</strong>.
+        </p>
+
+      </div>
 
 
 
@@ -1026,7 +1228,8 @@
 
 
         <!-- NOBLE GEMS CO., LTD. -->
-        <div class="network-card">
+
+        <div class="network-card reveal">
 
           <span class="network-location">
             BANGKOK · COLORED STONES
@@ -1100,7 +1303,8 @@
 
 
         <!-- SODHANI GEMS CORPORATION -->
-        <div class="network-card">
+
+        <div class="network-card reveal">
 
           <span class="network-location">
             JAIPUR · COLORED STONES
@@ -1166,7 +1370,8 @@
 
 
         <!-- SODHANI GEMS MUMBAI -->
-        <div class="network-card">
+
+        <div class="network-card reveal">
 
           <span class="network-location">
             MUMBAI · DIAMONDS
@@ -1187,7 +1392,8 @@
 
 
         <!-- MGM -->
-        <div class="network-card">
+
+        <div class="network-card reveal">
 
           <span class="network-location">
             JAIPUR · PEARLS
@@ -1208,7 +1414,8 @@
 
 
         <!-- SAMSARA -->
-        <div class="network-card samsara-card">
+
+        <div class="network-card samsara-card reveal">
 
           <span class="network-location">
             JAIPUR · FINE JEWELRY
@@ -1284,13 +1491,16 @@
 
 
 
-    <!-- CONTACT -->
+    <!-- =====================================
+         CONTACT
+    ====================================== -->
+
     <section id="contact" class="contact-section">
 
       <div class="section-inner contact-layout">
 
 
-        <div class="contact-intro">
+        <div class="contact-intro reveal">
 
           <p class="eyebrow">
             07 / CONTACT US
@@ -1335,7 +1545,7 @@
 
 
 
-        <div class="contact-box">
+        <div class="contact-box reveal">
 
           <h3>Contact Details</h3>
 
@@ -1408,10 +1618,13 @@
 
 
 
-    <!-- MAP -->
+    <!-- =====================================
+         MAP
+    ====================================== -->
+
     <section class="map-section">
 
-      <div class="map-heading">
+      <div class="map-heading reveal">
 
         <p class="eyebrow">
           OUR LOCATION
@@ -1447,7 +1660,10 @@
 
 
 
-  <!-- FOOTER -->
+  <!-- =====================================
+       FOOTER
+  ====================================== -->
+
   <footer>
 
     <div class="footer-main">
@@ -1492,6 +1708,554 @@
     </div>
 
   </footer>
+
+
+
+  <!-- =====================================
+       FLOATING CONTACT MENU
+  ====================================== -->
+
+  <div class="floating-contact" id="floatingContact">
+
+    <div
+      class="floating-contact-menu"
+      id="floatingContactMenu"
+      aria-label="Contact options"
+      hidden>
+
+      <a
+        href="https://wa.me/66816280370"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        <span class="contact-option-icon">W</span>
+        WhatsApp
+
+      </a>
+
+      <a
+        href="https://line.me/ti/p/+66816280370"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        <span class="contact-option-icon">L</span>
+        LINE
+
+      </a>
+
+      <a href="mailto:mohansodhani@hotmail.com">
+
+        <span class="contact-option-icon">@</span>
+        Email
+
+      </a>
+
+    </div>
+
+
+    <button
+      type="button"
+      class="floating-contact-button"
+      id="floatingContactToggle"
+      aria-label="Open contact options"
+      aria-controls="floatingContactMenu"
+      aria-expanded="false">
+
+      <svg
+        viewBox="0 0 24 24"
+        width="25"
+        height="25"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true">
+
+        <path
+          d="M20 11.5a7.8 7.8 0 0 1-8 7.5 9.2 9.2 0 0 1-4-.9L3 20l1.5-4A7.2 7.2 0 0 1 4 11.5 7.8 7.8 0 0 1 12 4a7.8 7.8 0 0 1 8 7.5Z"/>
+
+        <path d="M8 11.5h8"/>
+
+      </svg>
+
+    </button>
+
+  </div>
+
+
+
+  <!-- =====================================
+       VERY SMALL BACK TO TOP
+  ====================================== -->
+
+  <button
+    type="button"
+    class="back-to-top"
+    id="backToTop"
+    aria-label="Back to top">
+
+    <svg
+      viewBox="0 0 24 24"
+      width="15"
+      height="15"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true">
+
+      <path d="m6 14 6-6 6 6"/>
+
+    </svg>
+
+  </button>
+
+
+
+  <!-- =====================================
+       DIAMOND IMAGE VIEWER
+  ====================================== -->
+
+  <div
+    class="diamond-lightbox"
+    id="diamondLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Diamond image viewer"
+    hidden>
+
+    <button
+      type="button"
+      class="lightbox-close"
+      id="lightboxClose"
+      aria-label="Close diamond viewer">
+      ×
+    </button>
+
+
+    <button
+      type="button"
+      class="lightbox-arrow lightbox-prev"
+      id="lightboxPrev"
+      aria-label="Previous diamond">
+      ‹
+    </button>
+
+
+    <div class="lightbox-content">
+
+      <img
+        id="lightboxImage"
+        src=""
+        alt="Enlarged diamond photograph">
+
+      <h3 id="lightboxTitle">
+        Diamond
+      </h3>
+
+      <p class="lightbox-counter" id="lightboxCounter"></p>
+
+    </div>
+
+
+    <button
+      type="button"
+      class="lightbox-arrow lightbox-next"
+      id="lightboxNext"
+      aria-label="Next diamond">
+      ›
+    </button>
+
+  </div>
+
+
+
+  <!-- =====================================
+       JAVASCRIPT
+       ALL FUNCTIONALITY IN THIS FILE
+  ====================================== -->
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      /* -------------------------------------
+         MOBILE NAVIGATION
+      -------------------------------------- */
+
+      const mobileToggle =
+        document.getElementById("mobileMenuToggle");
+
+      const navigation =
+        document.getElementById("primaryNavigation");
+
+      function closeMobileMenu() {
+        navigation.classList.remove("mobile-open");
+
+        mobileToggle.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+        mobileToggle.setAttribute(
+          "aria-label",
+          "Open navigation menu"
+        );
+      }
+
+      mobileToggle.addEventListener("click", function () {
+        const isOpen =
+          navigation.classList.toggle("mobile-open");
+
+        mobileToggle.setAttribute(
+          "aria-expanded",
+          String(isOpen)
+        );
+
+        mobileToggle.setAttribute(
+          "aria-label",
+          isOpen
+            ? "Close navigation menu"
+            : "Open navigation menu"
+        );
+      });
+
+      navigation.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMobileMenu);
+      });
+
+      document.addEventListener("click", function (event) {
+        if (
+          !navigation.contains(event.target) &&
+          !mobileToggle.contains(event.target)
+        ) {
+          closeMobileMenu();
+        }
+      });
+
+      window.addEventListener("resize", function () {
+        if (window.innerWidth > 700) {
+          closeMobileMenu();
+        }
+      });
+
+
+
+      /* -------------------------------------
+         FLOATING CONTACT MENU
+      -------------------------------------- */
+
+      const floatingContact =
+        document.getElementById("floatingContact");
+
+      const contactToggle =
+        document.getElementById("floatingContactToggle");
+
+      const contactMenu =
+        document.getElementById("floatingContactMenu");
+
+      function closeContactMenu() {
+        contactMenu.hidden = true;
+
+        contactToggle.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+        contactToggle.setAttribute(
+          "aria-label",
+          "Open contact options"
+        );
+      }
+
+      contactToggle.addEventListener("click", function () {
+        const shouldOpen = contactMenu.hidden;
+
+        contactMenu.hidden = !shouldOpen;
+
+        contactToggle.setAttribute(
+          "aria-expanded",
+          String(shouldOpen)
+        );
+
+        contactToggle.setAttribute(
+          "aria-label",
+          shouldOpen
+            ? "Close contact options"
+            : "Open contact options"
+        );
+      });
+
+      document.addEventListener("click", function (event) {
+        if (!floatingContact.contains(event.target)) {
+          closeContactMenu();
+        }
+      });
+
+      contactMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeContactMenu);
+      });
+
+
+
+      /* -------------------------------------
+         BACK TO TOP
+      -------------------------------------- */
+
+      const backToTop =
+        document.getElementById("backToTop");
+
+      const reducedMotion =
+        window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        );
+
+      function updateBackToTop() {
+        backToTop.classList.toggle(
+          "visible",
+          window.scrollY > 600
+        );
+      }
+
+      window.addEventListener(
+        "scroll",
+        updateBackToTop,
+        { passive: true }
+      );
+
+      updateBackToTop();
+
+      backToTop.addEventListener("click", function () {
+        window.scrollTo({
+          top: 0,
+          behavior: reducedMotion.matches
+            ? "instant"
+            : "smooth"
+        });
+      });
+
+
+
+      /* -------------------------------------
+         DIAMOND LIGHTBOX
+      -------------------------------------- */
+
+      const diamondButtons =
+        Array.from(
+          document.querySelectorAll(
+            ".diamond-zoom-trigger"
+          )
+        );
+
+      const lightbox =
+        document.getElementById("diamondLightbox");
+
+      const lightboxImage =
+        document.getElementById("lightboxImage");
+
+      const lightboxTitle =
+        document.getElementById("lightboxTitle");
+
+      const lightboxCounter =
+        document.getElementById("lightboxCounter");
+
+      const lightboxClose =
+        document.getElementById("lightboxClose");
+
+      const lightboxPrev =
+        document.getElementById("lightboxPrev");
+
+      const lightboxNext =
+        document.getElementById("lightboxNext");
+
+      let currentDiamondIndex = 0;
+      let previousFocus = null;
+
+      function showDiamond(index) {
+        currentDiamondIndex =
+          (index + diamondButtons.length) %
+          diamondButtons.length;
+
+        const selected =
+          diamondButtons[currentDiamondIndex];
+
+        lightboxImage.src =
+          selected.dataset.diamondImage;
+
+        lightboxImage.alt =
+          selected.dataset.diamondName;
+
+        lightboxTitle.textContent =
+          selected.dataset.diamondName;
+
+        lightboxCounter.textContent =
+          (currentDiamondIndex + 1) +
+          " / " +
+          diamondButtons.length;
+      }
+
+      function openLightbox(index) {
+        previousFocus = document.activeElement;
+
+        closeContactMenu();
+        closeMobileMenu();
+
+        showDiamond(index);
+
+        lightbox.hidden = false;
+        document.body.classList.add("lightbox-open");
+
+        lightboxClose.focus();
+      }
+
+      function closeLightbox() {
+        if (lightbox.hidden) {
+          return;
+        }
+
+        lightbox.hidden = true;
+        document.body.classList.remove("lightbox-open");
+
+        lightboxImage.removeAttribute("src");
+
+        if (
+          previousFocus &&
+          typeof previousFocus.focus === "function"
+        ) {
+          previousFocus.focus();
+        }
+      }
+
+      diamondButtons.forEach(function (button, index) {
+        button.addEventListener("click", function () {
+          openLightbox(index);
+        });
+      });
+
+      lightboxClose.addEventListener(
+        "click",
+        closeLightbox
+      );
+
+      lightboxPrev.addEventListener("click", function () {
+        showDiamond(currentDiamondIndex - 1);
+      });
+
+      lightboxNext.addEventListener("click", function () {
+        showDiamond(currentDiamondIndex + 1);
+      });
+
+      lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+          closeContactMenu();
+          closeMobileMenu();
+          closeLightbox();
+          return;
+        }
+
+        if (lightbox.hidden) {
+          return;
+        }
+
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          showDiamond(currentDiamondIndex - 1);
+        }
+
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          showDiamond(currentDiamondIndex + 1);
+        }
+
+        if (event.key === "Tab") {
+          const controls = [
+            lightboxClose,
+            lightboxPrev,
+            lightboxNext
+          ];
+
+          const currentIndex =
+            controls.indexOf(document.activeElement);
+
+          if (currentIndex === -1) {
+            event.preventDefault();
+            lightboxClose.focus();
+          } else if (event.shiftKey && currentIndex === 0) {
+            event.preventDefault();
+            lightboxNext.focus();
+          } else if (!event.shiftKey && currentIndex === 2) {
+            event.preventDefault();
+            lightboxClose.focus();
+          }
+        }
+
+      });
+
+
+
+      /* -------------------------------------
+         SUBTLE SCROLL REVEAL ANIMATIONS
+      -------------------------------------- */
+
+      const revealElements =
+        document.querySelectorAll(".reveal");
+
+      if (
+        "IntersectionObserver" in window &&
+        !reducedMotion.matches
+      ) {
+
+        document.documentElement.classList.add(
+          "js-motion"
+        );
+
+        const revealObserver =
+          new IntersectionObserver(
+            function (entries, observer) {
+
+              entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+
+                  entry.target.classList.add(
+                    "revealed"
+                  );
+
+                  observer.unobserve(entry.target);
+
+                }
+
+              });
+
+            },
+            {
+              threshold: 0.08,
+              rootMargin: "0px 0px 30px 0px"
+            }
+          );
+
+        revealElements.forEach(function (element) {
+          revealObserver.observe(element);
+        });
+
+      } else {
+
+        revealElements.forEach(function (element) {
+          element.classList.add("revealed");
+        });
+
+      }
+
+    });
+  </script>
 
 </body>
 </html>
