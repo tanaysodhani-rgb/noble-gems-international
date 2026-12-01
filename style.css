@@ -2,45 +2,28 @@
 /* ============================================
    NOBLE GEMS INTERNATIONAL
    NAVY & CHAMPAGNE GOLD DESIGN
-
-   FEATURES:
-   1. Floating contact menu
-   2. Interactive diamond gallery
-   3. Mobile navigation
-   4. Small back-to-top button
-   5. Subtle scroll animations
+   VERSION 12
 ============================================ */
 
 
-/* ============================================
-   VARIABLES
-============================================ */
+/* GENERAL */
 
 :root {
   --navy: #091c34;
   --deep-navy: #061324;
   --navy-light: #18395b;
   --navy-mid: #112d4b;
-
   --gold: #c5a15b;
   --gold-light: #e2c88e;
   --gold-dark: #a88443;
-
   --ivory: #faf8f2;
   --cream: #f1ede2;
   --white: #ffffff;
-
   --text: #132945;
   --muted: #62758b;
-
   --border: rgba(197, 161, 91, 0.30);
   --shadow: 0 16px 48px rgba(9, 28, 52, 0.07);
 }
-
-
-/* ============================================
-   GENERAL
-============================================ */
 
 * {
   margin: 0;
@@ -94,9 +77,7 @@ textarea:focus-visible {
 }
 
 
-/* ============================================
-   TYPOGRAPHY
-============================================ */
+/* TYPOGRAPHY */
 
 h1,
 h2,
@@ -151,9 +132,7 @@ h2 {
 }
 
 
-/* ============================================
-   HERO
-============================================ */
+/* HERO */
 
 .hero {
   position: relative;
@@ -194,9 +173,7 @@ h2 {
 }
 
 
-/* ============================================
-   LARGE DESKTOP COMPANY BRANDING
-============================================ */
+/* DESKTOP HEADER */
 
 .navbar {
   position: relative;
@@ -269,28 +246,28 @@ h2 {
 }
 
 
-/* ============================================
-   DESKTOP NAVIGATION
-============================================ */
+/* NAVIGATION */
+/* Slightly tighter spacing for Family Network */
 
 .nav-links {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 30px;
+  gap: 22px;
   width: 100%;
   padding: 14px 0;
   border-top: 1px solid var(--border);
   color: var(--navy-light);
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: 1.3px;
+  letter-spacing: 1.1px;
   text-transform: uppercase;
 }
 
 .nav-links a {
   transition: color 0.2s ease;
+  white-space: nowrap;
 }
 
 .nav-links a:hover {
@@ -312,29 +289,17 @@ h2 {
   color: white;
 }
 
-
-/* ============================================
-   NEW MOBILE MENU BUTTON
-   HIDDEN ON DESKTOP
-============================================ */
-
 .mobile-menu-toggle {
   display: none;
-
   align-items: center;
   justify-content: center;
-
   width: 42px;
   height: 42px;
-
   padding: 7px;
-
   background: transparent;
   color: var(--navy);
-
   border: 1px solid var(--gold);
   border-radius: 4px;
-
   flex-shrink: 0;
 }
 
@@ -343,9 +308,7 @@ h2 {
 }
 
 
-/* ============================================
-   HERO CONTENT
-============================================ */
+/* HERO CONTENT */
 
 .hero-content {
   position: relative;
@@ -380,9 +343,7 @@ h2 {
 }
 
 
-/* ============================================
-   BUTTONS
-============================================ */
+/* BUTTONS */
 
 .button {
   display: inline-flex;
@@ -391,11 +352,9 @@ h2 {
   gap: 14px;
   min-height: 49px;
   padding: 14px 27px;
-
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 0.5px;
-
   border-radius: 4px;
 
   transition:
@@ -438,9 +397,7 @@ h2 {
 }
 
 
-/* ============================================
-   HERO STATS
-============================================ */
+/* HERO STATS */
 
 .hero-stats {
   display: flex;
@@ -478,9 +435,7 @@ h2 {
 }
 
 
-/* ============================================
-   MOVING TICKER
-============================================ */
+/* MOVING TICKER */
 
 .ticker {
   overflow: hidden;
@@ -518,9 +473,7 @@ h2 {
 }
 
 
-/* ============================================
-   ABOUT US
-============================================ */
+/* ABOUT US */
 
 .about-section {
   display: grid;
@@ -549,29 +502,18 @@ h2 {
 }
 
 
-/* ============================================
-   DIAMOND RANGE
-============================================ */
+/* DIAMOND RANGE */
 
 .diamonds-section {
   padding: 100px 7% 105px;
-
-  background: linear-gradient(
-    180deg,
-    #f3f0e9 0%,
-    #ffffff 100%
-  );
-
+  background: linear-gradient(180deg, #f3f0e9 0%, #fff 100%);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
 
 .diamond-grid {
   display: grid;
-  grid-template-columns:
-    minmax(0, 1fr)
-    minmax(0, 2fr);
-
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   gap: 23px;
   margin-top: 48px;
   align-items: stretch;
@@ -636,9 +578,7 @@ h2 {
 }
 
 
-/* ============================================
-   ROUND DIAMOND
-============================================ */
+/* ROUND DIAMOND */
 
 .round-card {
   background:
@@ -675,9 +615,7 @@ h2 {
 }
 
 
-/* ============================================
-   FANCY DIAMOND GALLERY
-============================================ */
+/* FANCY DIAMOND GALLERY */
 
 .fancy-card {
   background: #fcfbf7;
@@ -696,16 +634,12 @@ h2 {
   display: flex;
   flex-direction: column;
   align-items: center;
-
   min-width: 0;
-
   padding: 0;
   margin: 0;
-
   background: transparent;
   border: none;
   box-shadow: none;
-
   text-align: center;
 }
 
@@ -713,12 +647,9 @@ h2 {
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 100%;
   height: 140px;
-
   min-width: 0;
-
   background: transparent;
   border: none;
   overflow: hidden;
@@ -726,23 +657,17 @@ h2 {
 
 .fancy-image-frame img {
   display: block;
-
   width: 100%;
   height: 100%;
-
   max-width: 100%;
   max-height: 100%;
-
   object-fit: contain;
   object-position: center;
-
   background: transparent;
   border: none;
   padding: 0;
   margin: 0;
-
   mix-blend-mode: multiply;
-
   transition: transform 0.3s ease;
 }
 
@@ -753,55 +678,39 @@ h2 {
 .fancy-image figcaption {
   display: block;
   margin-top: 9px;
-
   font-family: 'Manrope', sans-serif;
-
   font-size: 11px;
   font-weight: 700;
-
   letter-spacing: 0.7px;
   color: var(--navy);
-
   line-height: 1.5;
   text-align: center;
 }
 
 .fancy-image figcaption::after {
   content: "";
-
   display: block;
-
   width: 23px;
   height: 1px;
-
   background: var(--gold);
-
   margin: 7px auto 0;
 }
 
 
-/* ============================================
-   NEW - CLICKABLE DIAMOND IMAGES
-============================================ */
+/* CLICKABLE DIAMONDS */
 
 .diamond-zoom-trigger {
   display: flex;
   justify-content: center;
   align-items: center;
-
   width: 100%;
   height: 100%;
-
   min-width: 0;
-
   background: transparent;
   border: none;
-
   padding: 0;
   margin: 0;
-
   cursor: zoom-in;
-
   color: inherit;
 }
 
@@ -825,9 +734,7 @@ h2 {
 }
 
 
-/* ============================================
-   SPECIFIC REQUIREMENTS
-============================================ */
+/* SPECIFIC REQUIREMENTS */
 
 .specific-requirement-text {
   margin-top: 55px;
@@ -857,12 +764,9 @@ h2 {
   align-items: center;
   gap: 14px;
   margin-top: 26px;
-
   font-size: 13px;
   font-weight: 800;
-
   color: var(--navy);
-
   border-bottom: 1px solid var(--gold);
   padding-bottom: 7px;
 }
@@ -881,9 +785,7 @@ h2 {
 }
 
 
-/* ============================================
-   CERTIFICATION
-============================================ */
+/* CERTIFICATION */
 
 .certification-section {
   padding-top: 110px;
@@ -905,19 +807,11 @@ h2 {
 .cert-card {
   display: flex;
   flex-direction: column;
-
   min-width: 0;
   min-height: 350px;
-
-  background: linear-gradient(
-    145deg,
-    #ffffff,
-    #f8f6f0
-  );
-
+  background: linear-gradient(145deg, #fff, #f8f6f0);
   border: 1px solid var(--border);
   border-radius: 5px;
-
   padding: 34px 30px;
   box-shadow: var(--shadow);
 
@@ -935,35 +829,27 @@ h2 {
 
 .cert-index {
   display: block;
-
   font-size: 10px;
   font-weight: 800;
-
   color: var(--gold-dark);
   letter-spacing: 1.3px;
-
   margin-bottom: 20px;
 }
 
 .cert-card h3 {
   font-family: 'Manrope', sans-serif;
-
   font-size: 48px;
   font-weight: 800;
-
   line-height: 1.15;
   color: var(--navy);
-
   margin-bottom: 7px;
 }
 
 .cert-full-name {
   font-size: 14px;
   line-height: 1.6;
-
   font-weight: 700;
   color: var(--muted);
-
   min-height: 44px;
 }
 
@@ -975,9 +861,7 @@ h2 {
 .cert-description {
   font-size: 14px;
   line-height: 1.85;
-
   color: var(--muted);
-
   margin-bottom: 26px;
 }
 
@@ -986,17 +870,12 @@ h2 {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-
   margin-top: auto;
   padding: 13px 15px;
-
   background: var(--navy);
   color: white;
-
   border-radius: 3px;
-
   font-family: 'Manrope', sans-serif;
-
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.2px;
@@ -1018,16 +897,12 @@ h2 {
 }
 
 
-/* ============================================
-   GRADING EXPLANATION
-============================================ */
+/* GRADING INFORMATION */
 
 .cert-information {
   margin-top: 33px;
   padding: 33px 36px;
-
   background: #f5f0e5;
-
   border-left: 3px solid var(--gold);
   border-radius: 3px;
 }
@@ -1035,7 +910,6 @@ h2 {
 .cert-information-heading {
   display: flex;
   align-items: center;
-
   gap: 14px;
   margin-bottom: 15px;
 }
@@ -1055,9 +929,7 @@ h2 {
 .cert-information p {
   max-width: 1000px;
   margin-top: 12px;
-
   color: var(--muted);
-
   font-size: 15px;
   line-height: 1.9;
 }
@@ -1073,17 +945,13 @@ h2 {
 .cert-disclaimer {
   max-width: 1050px;
   margin-top: 25px;
-
   font-size: 12px;
   line-height: 1.85;
-
   color: #788494;
 }
 
 
-/* ============================================
-   DIAMOND REQUEST
-============================================ */
+/* DIAMOND REQUEST */
 
 .request-section {
   background: linear-gradient(
@@ -1092,7 +960,6 @@ h2 {
     #102b49 58%,
     #18395b 100%
   );
-
   padding: 110px 7%;
 }
 
@@ -1124,7 +991,6 @@ h2 {
 
 .request-highlight {
   margin-top: 50px;
-
   border-left: 2px solid var(--gold);
   padding: 10px 0 10px 24px;
 }
@@ -1143,30 +1009,22 @@ h2 {
 }
 
 
-/* ============================================
-   REQUEST FORM
-============================================ */
+/* REQUEST FORM */
 
 .request-form {
   background: white;
-
   border-radius: 6px;
   padding: 38px;
-
   box-shadow: 0 28px 65px rgba(0, 0, 0, 0.15);
 }
 
 .request-form label {
   display: block;
-
   color: var(--navy);
-
   font-size: 11px;
   font-weight: 800;
-
   letter-spacing: 1.1px;
   text-transform: uppercase;
-
   margin-bottom: 19px;
 }
 
@@ -1179,22 +1037,16 @@ h2 {
 .request-form input,
 .request-form textarea {
   display: block;
-
   width: 100%;
   min-width: 0;
-
   margin-top: 8px;
   padding: 14px 15px;
-
   border-radius: 3px;
-
   border: 1px solid #dfe3e8;
   background: #f7f8fa;
-
   font-size: 13px;
   font-weight: 500;
   color: var(--navy);
-
   outline: none;
 
   transition:
@@ -1229,9 +1081,7 @@ h2 {
 }
 
 
-/* ============================================
-   OFFICE NETWORK
-============================================ */
+/* OFFICE NETWORK */
 
 .offices-section {
   padding: 110px 7%;
@@ -1246,12 +1096,7 @@ h2 {
 }
 
 .office-panel {
-  background: linear-gradient(
-    145deg,
-    #091c34 0%,
-    #18395b 100%
-  );
-
+  background: linear-gradient(145deg, #091c34 0%, #18395b 100%);
   padding: 37px;
   border-radius: 5px;
   color: white;
@@ -1285,7 +1130,6 @@ h2 {
   justify-content: space-between;
   gap: 22px;
   padding: 15px 0;
-
   border-top: 1px solid rgba(255,255,255,0.17);
 }
 
@@ -1308,12 +1152,9 @@ h2 {
 
 .approach-card {
   background: white;
-
   padding: 25px 29px;
-
   border: 1px solid var(--border);
   border-radius: 5px;
-
   box-shadow: var(--shadow);
 }
 
@@ -1338,9 +1179,7 @@ h2 {
 }
 
 
-/* ============================================
-   BRAND QUOTE
-============================================ */
+/* BRAND QUOTE */
 
 .quote-section {
   background:
@@ -1363,10 +1202,8 @@ h2 {
 .quote-inner > p {
   font-family: 'Cormorant Garamond', serif;
   font-size: clamp(38px, 5.3vw, 70px);
-
   line-height: 1.12;
   font-weight: 600;
-
   margin-top: 0;
 }
 
@@ -1390,9 +1227,7 @@ h2 {
 }
 
 
-/* ============================================
-   ADDITIONAL SOURCING
-============================================ */
+/* ADDITIONAL SOURCING / FAMILY NETWORK */
 
 .additional-section {
   padding-top: 110px;
@@ -1419,12 +1254,9 @@ h2 {
 
 .network-card {
   background: white;
-
   border: 1px solid var(--border);
   border-radius: 5px;
-
   padding: 30px;
-
   box-shadow: var(--shadow);
 
   transition:
@@ -1439,11 +1271,9 @@ h2 {
 
 .network-location {
   display: block;
-
   font-size: 10px;
   letter-spacing: 1.5px;
   font-weight: 800;
-
   color: var(--gold-dark);
   margin-bottom: 14px;
 }
@@ -1467,7 +1297,6 @@ h2 {
 
 .network-card a {
   color: var(--navy-light);
-
   text-decoration: underline;
   text-decoration-color: var(--gold);
   text-underline-offset: 4px;
@@ -1478,9 +1307,7 @@ h2 {
 }
 
 
-/* ============================================
-   INSTAGRAM ICONS
-============================================ */
+/* INSTAGRAM ICONS */
 
 .network-company-heading {
   display: flex;
@@ -1500,15 +1327,11 @@ h2 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
   width: 38px;
   height: 38px;
-
   flex-shrink: 0;
-
   border: none;
   border-radius: 9px;
-
   text-decoration: none;
 
   transition:
@@ -1523,12 +1346,9 @@ h2 {
 
 .network-instagram-icon {
   display: block;
-
   width: 34px;
   height: 34px;
-
   flex-shrink: 0;
-
   background: transparent;
   border: none;
   border-radius: 9px;
@@ -1536,18 +1356,11 @@ h2 {
 }
 
 
-/* ============================================
-   CONTACT
-============================================ */
+/* CONTACT */
 
 .contact-section {
   padding: 110px 7%;
-
-  background: linear-gradient(
-    145deg,
-    #f0ede5 0%,
-    #f6f5ee 100%
-  );
+  background: linear-gradient(145deg, #f0ede5 0%, #f6f5ee 100%);
 }
 
 .contact-layout {
@@ -1569,10 +1382,8 @@ h2 {
 
 .contact-box {
   background: white;
-
   border-radius: 5px;
   border: 1px solid var(--border);
-
   padding: 36px;
   box-shadow: var(--shadow);
 }
@@ -1613,9 +1424,7 @@ h2 {
 }
 
 
-/* ============================================
-   MAP
-============================================ */
+/* MAP */
 
 .map-section {
   background: white;
@@ -1644,9 +1453,7 @@ h2 {
 }
 
 
-/* ============================================
-   FOOTER
-============================================ */
+/* FOOTER */
 
 footer {
   padding: 55px 7% 25px;
@@ -1699,9 +1506,7 @@ footer {
   justify-content: space-between;
   gap: 25px;
   padding-top: 20px;
-
   border-top: 1px solid rgba(255,255,255,0.12);
-
   color: #98acb8;
   font-size: 11px;
 }
@@ -1711,18 +1516,13 @@ footer {
 }
 
 
-/* ============================================
-   NEW FLOATING CONTACT BUTTON
-============================================ */
+/* FLOATING CONTACT */
 
 .floating-contact {
   position: fixed;
-
   right: 24px;
   bottom: 24px;
-
   z-index: 900;
-
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -1733,17 +1533,12 @@ footer {
   display: flex;
   justify-content: center;
   align-items: center;
-
   width: 54px;
   height: 54px;
-
   border-radius: 50%;
-
   background: var(--navy);
   color: var(--gold-light);
-
   border: 1px solid var(--gold);
-
   box-shadow: 0 10px 30px rgba(9, 28, 52, 0.22);
 
   transition:
@@ -1754,9 +1549,7 @@ footer {
 
 .floating-contact-button:hover {
   transform: translateY(-3px);
-
   background: var(--navy-light);
-
   box-shadow: 0 14px 34px rgba(9, 28, 52, 0.28);
 }
 
@@ -1766,35 +1559,24 @@ footer {
 
 .floating-contact-menu {
   width: 190px;
-
   display: flex;
   flex-direction: column;
-
   background: white;
-
   border: 1px solid var(--border);
   border-radius: 7px;
-
   overflow: hidden;
-
   box-shadow: 0 14px 35px rgba(9, 28, 52, 0.18);
 }
 
 .floating-contact-menu a {
   display: flex;
   align-items: center;
-
   gap: 12px;
-
   padding: 13px 16px;
-
   color: var(--navy);
-
   font-size: 12px;
   font-weight: 800;
-
   border-bottom: 1px solid #eeeae2;
-
   transition: background 0.2s ease;
 }
 
@@ -1810,54 +1592,40 @@ footer {
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 27px;
   height: 27px;
-
   flex-shrink: 0;
-
   border-radius: 50%;
-
   background: var(--navy);
   color: var(--gold-light);
-
   font-size: 12px;
   font-weight: 800;
 }
 
 
-/* ============================================
-   NEW SMALL BACK-TO-TOP BUTTON
-============================================ */
+/* SMALL BACK TO TOP */
 
 .back-to-top {
   position: fixed;
-
   right: 36px;
   bottom: 91px;
-
   z-index: 899;
 
   display: flex;
   align-items: center;
   justify-content: center;
-
   width: 30px;
   height: 30px;
 
   background: var(--navy);
   color: var(--gold-light);
-
   border: 1px solid var(--gold);
   border-radius: 5px;
-
   box-shadow: 0 5px 14px rgba(9, 28, 52, 0.16);
 
   opacity: 0;
   visibility: hidden;
-
   transform: translateY(8px);
-
   pointer-events: none;
 
   transition:
@@ -1870,7 +1638,6 @@ footer {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
-
   pointer-events: auto;
 }
 
@@ -1879,9 +1646,7 @@ footer {
 }
 
 
-/* ============================================
-   NEW DIAMOND LIGHTBOX
-============================================ */
+/* DIAMOND LIGHTBOX */
 
 body.lightbox-open {
   overflow: hidden;
@@ -1890,7 +1655,6 @@ body.lightbox-open {
 .diamond-lightbox {
   position: fixed;
   inset: 0;
-
   z-index: 2000;
 
   display: flex;
@@ -1898,11 +1662,8 @@ body.lightbox-open {
   justify-content: center;
 
   padding: 65px 80px;
-
   background: rgba(5, 15, 29, 0.96);
-
   color: white;
-
   backdrop-filter: blur(7px);
 }
 
@@ -1911,61 +1672,44 @@ body.lightbox-open {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-
   width: 100%;
   max-width: 850px;
-
   min-width: 0;
-
   text-align: center;
 }
 
 .lightbox-content img {
   display: block;
-
   width: auto;
   max-width: 100%;
-
   height: auto;
   max-height: 68vh;
-
   object-fit: contain;
-
   background: transparent;
-
   border-radius: 4px;
-
-  box-shadow: 0 10px 45px rgba(0,0,0,0.20);
+  box-shadow: 0 10px 45px rgba(0, 0, 0, 0.20);
 }
 
 .lightbox-content h3 {
   font-family: 'Cormorant Garamond', serif;
-
   font-size: 34px;
   font-weight: 600;
-
   color: var(--gold-light);
-
   margin-top: 20px;
 }
 
 .lightbox-counter {
   color: #a7b5c5;
-
   font-size: 11px;
   font-weight: 700;
-
   letter-spacing: 2px;
-
   margin-top: 3px;
 }
 
 .lightbox-close {
   position: absolute;
-
   top: 20px;
   right: 25px;
-
   width: 45px;
   height: 45px;
 
@@ -1974,25 +1718,20 @@ body.lightbox-open {
   justify-content: center;
 
   background: transparent;
-
-  border: 1px solid rgba(226,200,142,0.5);
+  border: 1px solid rgba(226, 200, 142, 0.5);
   border-radius: 50%;
-
   color: var(--gold-light);
-
   font-size: 32px;
   font-weight: 300;
-
   line-height: 1;
 }
 
 .lightbox-close:hover {
-  background: rgba(255,255,255,0.08);
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .lightbox-arrow {
   position: absolute;
-
   top: 50%;
   transform: translateY(-50%);
 
@@ -2003,22 +1742,19 @@ body.lightbox-open {
   align-items: center;
   justify-content: center;
 
-  background: rgba(255,255,255,0.06);
-
-  border: 1px solid rgba(226,200,142,0.4);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(226, 200, 142, 0.4);
   border-radius: 50%;
-
   color: var(--gold-light);
 
   font-family: Georgia, serif;
   font-size: 38px;
   font-weight: 400;
-
   line-height: 1;
 }
 
 .lightbox-arrow:hover {
-  background: rgba(255,255,255,0.14);
+  background: rgba(255, 255, 255, 0.14);
 }
 
 .lightbox-prev {
@@ -2030,21 +1766,10 @@ body.lightbox-open {
 }
 
 
-/* ============================================
-   NEW SUBTLE SCROLL ANIMATIONS
-============================================ */
-
-/*
-  Content is visible by default.
-
-  JavaScript only activates transitions
-  when IntersectionObserver is available
-  and reduced motion is not requested.
-*/
+/* SCROLL ANIMATIONS */
 
 .js-motion .reveal {
   opacity: 0;
-
   transform: translateY(16px);
 
   transition:
@@ -2058,9 +1783,7 @@ body.lightbox-open {
 }
 
 
-/* ============================================
-   RESPONSIVE: SMALL DESKTOP
-============================================ */
+/* SMALLER DESKTOP */
 
 @media (max-width: 1200px) {
 
@@ -2078,7 +1801,9 @@ body.lightbox-open {
   }
 
   .nav-links {
-    gap: 22px;
+    gap: 16px;
+    font-size: 11px;
+    letter-spacing: 0.8px;
   }
 
   .round-diamond-image img,
@@ -2102,9 +1827,7 @@ body.lightbox-open {
 }
 
 
-/* ============================================
-   RESPONSIVE: TABLET
-============================================ */
+/* TABLET */
 
 @media (max-width: 1000px) {
 
@@ -2135,8 +1858,13 @@ body.lightbox-open {
   }
 
   .nav-links {
-    gap: 19px;
-    font-size: 11px;
+    gap: 12px;
+    font-size: 10px;
+    letter-spacing: 0.4px;
+  }
+
+  .nav-links .nav-button {
+    padding: 12px 15px;
   }
 
   .about-section,
@@ -2198,17 +1926,13 @@ body.lightbox-open {
 }
 
 
-/* ============================================
-   RESPONSIVE: MOBILE
-============================================ */
+/* MOBILE */
 
 @media (max-width: 700px) {
 
   .hero {
     min-height: auto;
-
     padding: 16px 5% 65px;
-
     border-left: 6px solid var(--navy);
   }
 
@@ -2220,8 +1944,6 @@ body.lightbox-open {
     margin-bottom: 42px;
   }
 
-  /* MOBILE BRANDING */
-
   .masthead {
     padding: 15px 0 20px;
     flex-direction: column;
@@ -2229,10 +1951,8 @@ body.lightbox-open {
 
   .brand {
     flex-direction: column;
-
     gap: 4px;
     width: 100%;
-
     justify-content: center;
   }
 
@@ -2243,7 +1963,6 @@ body.lightbox-open {
 
   .brand-text span {
     font-size: clamp(36px, 7.5vw, 50px);
-
     line-height: 1;
     letter-spacing: -0.5px;
   }
@@ -2254,34 +1973,25 @@ body.lightbox-open {
     margin-top: 12px;
   }
 
-  /* NEW MOBILE NAVIGATION */
+  /* MOBILE MENU */
 
   .mobile-menu-toggle {
     display: flex;
-
     align-self: flex-end;
-
     margin-top: 15px;
     margin-right: 3px;
   }
 
   .nav-links {
     display: none;
-
     flex-direction: column;
     align-items: stretch;
-
     gap: 0;
-
     width: 100%;
-
     padding: 8px 0;
-
     justify-content: flex-start;
-
     font-size: 11px;
     letter-spacing: 1.3px;
-
     border-top: 1px solid var(--border);
   }
 
@@ -2291,12 +2001,9 @@ body.lightbox-open {
 
   .nav-links a {
     display: block;
-
     width: 100%;
-
     padding: 13px 17px;
-
-    border-bottom: 1px solid rgba(197,161,91,0.15);
+    border-bottom: 1px solid rgba(197, 161, 91, 0.15);
   }
 
   .nav-links a:last-child {
@@ -2305,13 +2012,9 @@ body.lightbox-open {
 
   .nav-links .nav-button {
     display: block;
-
     width: calc(100% - 24px);
-
     text-align: center;
-
     margin: 10px 12px;
-
     padding: 12px 15px;
   }
 
@@ -2333,10 +2036,8 @@ body.lightbox-open {
 
   .hero-stats div {
     border: none;
-
     padding: 0;
     margin: 0;
-
     width: calc(50% - 10px);
   }
 
@@ -2383,12 +2084,9 @@ body.lightbox-open {
   }
 
   .fancy-image-row {
-    grid-template-columns:
-      repeat(3, minmax(0, 1fr));
-
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 9px;
     row-gap: 22px;
-
     margin-top: 27px;
   }
 
@@ -2453,7 +2151,7 @@ body.lightbox-open {
     padding: 25px;
   }
 
-  /* NETWORK */
+  /* FAMILY NETWORK */
 
   .network-grid {
     grid-template-columns: 1fr;
@@ -2526,12 +2224,11 @@ body.lightbox-open {
   .back-to-top {
     right: 24px;
     bottom: 78px;
-
     width: 30px;
     height: 30px;
   }
 
-  /* DIAMOND LIGHTBOX */
+  /* LIGHTBOX */
 
   .diamond-lightbox {
     padding: 75px 55px;
@@ -2567,9 +2264,7 @@ body.lightbox-open {
 }
 
 
-/* ============================================
-   EXTRA SMALL MOBILE
-============================================ */
+/* VERY SMALL PHONES */
 
 @media (max-width: 390px) {
 
@@ -2628,9 +2323,7 @@ body.lightbox-open {
 }
 
 
-/* ============================================
-   ACCESSIBILITY AND REDUCED MOTION
-============================================ */
+/* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
 
