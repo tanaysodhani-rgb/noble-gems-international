@@ -1,8 +1,8 @@
 
 /* ============================================
    NOBLE GEMS INTERNATIONAL
-   LARGE BRAND MASTHEAD
-   NAVY / CHAMPAGNE GOLD / IVORY
+   PREMIUM NAVY & GOLD DESIGN
+   EXTRA LARGE BRANDING
 ============================================ */
 
 :root {
@@ -22,8 +22,8 @@
   --text: #132945;
   --muted: #62758b;
 
-  --border: rgba(197,161,91,0.30);
-  --shadow: 0 16px 48px rgba(9,28,52,0.07);
+  --border: rgba(197, 161, 91, 0.30);
+  --shadow: 0 16px 48px rgba(9, 28, 52, 0.07);
 }
 
 
@@ -98,7 +98,7 @@ h3 {
 }
 
 h2 {
-  font-size: clamp(42px,5vw,72px);
+  font-size: clamp(42px, 5vw, 72px);
   line-height: 1.04;
   font-weight: 600;
   letter-spacing: -1px;
@@ -148,12 +148,12 @@ h2 {
   background:
     radial-gradient(
       circle at 84% 31%,
-      rgba(197,161,91,0.10),
+      rgba(197, 161, 91, 0.10),
       transparent 30%
     ),
     radial-gradient(
       circle at 68% 12%,
-      rgba(197,161,91,0.16),
+      rgba(197, 161, 91, 0.16),
       transparent 32%
     ),
     linear-gradient(
@@ -173,14 +173,14 @@ h2 {
   bottom: 8%;
   width: 240px;
   height: 240px;
-  border: 1px solid rgba(197,161,91,0.17);
+  border: 1px solid rgba(197, 161, 91, 0.17);
   border-radius: 50%;
   pointer-events: none;
 }
 
 
 /* ============================================
-   NEW EXTRA LARGE BRAND MASTHEAD
+   NAVIGATION CONTAINER
 ============================================ */
 
 .navbar {
@@ -200,7 +200,10 @@ h2 {
   border-bottom: 1px solid var(--border);
 }
 
-/* Branding now has its own full-width row */
+
+/* ============================================
+   EXTRA LARGE COMPANY BRANDING
+============================================ */
 
 .masthead {
   display: flex;
@@ -212,14 +215,12 @@ h2 {
   padding: 8px 0 16px;
 }
 
-/* Logo and company name */
-
 .brand {
   display: flex;
   align-items: center;
   justify-content: center;
 
-  gap: 30px;
+  gap: 20px;
 
   width: fit-content;
   max-width: 100%;
@@ -227,59 +228,60 @@ h2 {
   color: var(--navy);
 }
 
-/* MUCH BIGGER LOGO */
+/* 25% LARGER LOGO */
 
 .logo-mark {
   display: block;
 
-  width: 200px;
-  height: 200px;
+  width: 250px;
+  height: 250px;
 
   flex-shrink: 0;
   object-fit: contain;
 }
 
-/* Company name and Co., Ltd. */
+/* COMPANY NAME ALIGNMENT */
 
 .brand-text {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+
   align-items: center;
+  justify-content: center;
 
   min-width: 0;
-
   text-align: center;
 }
+
+/* LARGER COMPANY NAME */
 
 .brand-text span {
   display: block;
 
   font-family: 'Cormorant Garamond', serif;
 
-  font-size: clamp(43px,5.4vw,76px);
-
+  font-size: clamp(48px, 5.8vw, 88px);
   font-weight: 700;
 
   line-height: 0.96;
-
   letter-spacing: -1.6px;
 
   color: var(--navy);
 }
 
+/* CENTERED GOLD CO., LTD. */
+
 .brand-text small {
   display: block;
 
-  margin-top: 18px;
+  margin-top: 16px;
 
   font-family: 'Manrope', sans-serif;
 
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 800;
 
   letter-spacing: 5px;
-
   text-transform: uppercase;
 
   color: var(--gold-dark);
@@ -287,7 +289,7 @@ h2 {
 
 
 /* ============================================
-   NAVIGATION ON SEPARATE ROW
+   NAVIGATION LINKS
 ============================================ */
 
 .nav-links {
@@ -296,7 +298,6 @@ h2 {
   justify-content: center;
 
   flex-wrap: wrap;
-
   gap: 30px;
 
   width: 100%;
@@ -359,7 +360,7 @@ h2 {
 }
 
 .hero h1 {
-  font-size: clamp(48px,6.1vw,83px);
+  font-size: clamp(48px, 6.1vw, 83px);
 
   line-height: 1.04;
   letter-spacing: -1.5px;
@@ -397,14 +398,12 @@ h2 {
   gap: 14px;
 
   min-height: 49px;
-
   padding: 14px 27px;
 
   font-size: 13px;
   font-weight: 800;
 
   letter-spacing: 0.5px;
-
   border-radius: 4px;
 
   transition:
@@ -423,7 +422,7 @@ h2 {
 
   border: 1px solid var(--navy);
 
-  box-shadow: 0 12px 25px rgba(9,28,52,0.13);
+  box-shadow: 0 12px 25px rgba(9, 28, 52, 0.13);
 }
 
 .primary:hover {
@@ -451,7 +450,7 @@ h2 {
 
 
 /* ============================================
-   HERO STATS
+   HERO STATISTICS
 ============================================ */
 
 .hero-stats {
@@ -537,8 +536,13 @@ h2 {
 }
 
 @keyframes tickerScroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 
@@ -599,8 +603,8 @@ h2 {
   display: grid;
 
   grid-template-columns:
-    minmax(0,1fr)
-    minmax(0,2fr);
+    minmax(0, 1fr)
+    minmax(0, 2fr);
 
   gap: 23px;
 
@@ -627,7 +631,7 @@ h2 {
 .diamond-card:hover {
   transform: translateY(-4px);
 
-  box-shadow: 0 25px 60px rgba(9,28,52,0.11);
+  box-shadow: 0 25px 60px rgba(9, 28, 52, 0.11);
 }
 
 .diamond-card-content {
@@ -686,7 +690,7 @@ h2 {
   background:
     radial-gradient(
       circle at 50% 77%,
-      rgba(197,161,91,0.09),
+      rgba(197, 161, 91, 0.09),
       transparent 48%
     ),
     var(--ivory);
@@ -707,7 +711,7 @@ h2 {
 .round-diamond-image img {
   display: block;
 
-  width: min(100%,290px);
+  width: min(100%, 290px);
   height: auto;
 
   max-height: 320px;
@@ -716,7 +720,6 @@ h2 {
 
   border: none;
   background: transparent;
-
   padding: 0;
 
   mix-blend-mode: multiply;
@@ -724,7 +727,7 @@ h2 {
 
 
 /* ============================================
-   FANCY DIAMOND GRID
+   FANCY DIAMOND GALLERY
 ============================================ */
 
 .fancy-card {
@@ -735,7 +738,7 @@ h2 {
   display: grid;
 
   grid-template-columns:
-    repeat(3,minmax(0,1fr));
+    repeat(3, minmax(0, 1fr));
 
   gap: 12px;
   margin-top: 28px;
@@ -753,7 +756,7 @@ h2 {
 
   background: #f3f0e9;
 
-  border: 1px solid rgba(9,28,52,0.06);
+  border: 1px solid rgba(9, 28, 52, 0.06);
   border-radius: 4px;
 
   transition:
@@ -773,8 +776,8 @@ h2 {
   height: 100px;
 
   object-fit: contain;
-  border: none;
 
+  border: none;
   mix-blend-mode: multiply;
 }
 
@@ -807,7 +810,6 @@ h2 {
   font-weight: 700;
 
   color: var(--navy);
-
   margin-bottom: 13px;
 }
 
@@ -828,7 +830,6 @@ h2 {
   align-items: center;
 
   gap: 14px;
-
   margin-top: 26px;
 
   font-size: 13px;
@@ -865,7 +866,7 @@ h2 {
 
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
+  grid-template-columns: repeat(3, 1fr);
 
   gap: 22px;
   margin-top: 45px;
@@ -928,7 +929,7 @@ h2 {
 
 
 /* ============================================
-   DIAMOND REQUEST
+   DIAMOND REQUEST SECTION
 ============================================ */
 
 .request-section {
@@ -957,7 +958,7 @@ h2 {
 
 .request-intro h2 {
   color: white;
-  font-size: clamp(42px,4.5vw,65px);
+  font-size: clamp(42px, 4.5vw, 65px);
 }
 
 .request-intro .heading-accent {
@@ -990,13 +991,14 @@ h2 {
 
 .request-highlight p {
   color: #c7d2df;
+
   margin-top: 10px;
   font-size: 15px;
 }
 
 
 /* ============================================
-   REQUEST FORM
+   DIAMOND REQUEST FORM
 ============================================ */
 
 .request-form {
@@ -1005,7 +1007,7 @@ h2 {
   border-radius: 6px;
   padding: 38px;
 
-  box-shadow: 0 28px 65px rgba(0,0,0,0.15);
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.15);
 }
 
 .request-form label {
@@ -1026,7 +1028,7 @@ h2 {
   display: grid;
 
   grid-template-columns:
-    repeat(2,minmax(0,1fr));
+    repeat(2, minmax(0, 1fr));
 
   gap: 17px;
 }
@@ -1148,7 +1150,7 @@ h2 {
   gap: 22px;
   padding: 15px 0;
 
-  border-top: 1px solid rgba(255,255,255,0.17);
+  border-top: 1px solid rgba(255, 255, 255, 0.17);
 }
 
 .office-details span {
@@ -1205,14 +1207,14 @@ h2 {
 
 
 /* ============================================
-   QUOTE
+   BRAND QUOTE
 ============================================ */
 
 .quote-section {
   background:
     radial-gradient(
       circle at 80% 50%,
-      rgba(197,161,91,0.12),
+      rgba(197, 161, 91, 0.12),
       transparent 40%
     ),
     var(--deep-navy);
@@ -1240,7 +1242,7 @@ h2 {
 .quote-inner > p {
   font-family: 'Cormorant Garamond', serif;
 
-  font-size: clamp(38px,5.3vw,70px);
+  font-size: clamp(38px, 5.3vw, 70px);
 
   line-height: 1.12;
   font-weight: 600;
@@ -1298,7 +1300,7 @@ h2 {
   display: grid;
 
   grid-template-columns:
-    repeat(2,minmax(0,1fr));
+    repeat(2, minmax(0, 1fr));
 
   gap: 21px;
 }
@@ -1310,7 +1312,6 @@ h2 {
   border-radius: 5px;
 
   padding: 30px;
-
   box-shadow: var(--shadow);
 
   transition:
@@ -1370,7 +1371,7 @@ h2 {
 
 
 /* ============================================
-   CONTACT
+   CONTACT SECTION
 ============================================ */
 
 .contact-section {
@@ -1469,7 +1470,7 @@ h2 {
 }
 
 .map-heading h2 {
-  font-size: clamp(42px,5vw,65px);
+  font-size: clamp(42px, 5vw, 65px);
 }
 
 .map-heading > p:last-child {
@@ -1552,7 +1553,7 @@ footer {
   gap: 25px;
   padding-top: 20px;
 
-  border-top: 1px solid rgba(255,255,255,0.12);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
 
   color: #98acb8;
   font-size: 11px;
@@ -1570,12 +1571,16 @@ footer {
 @media (max-width: 1200px) {
 
   .logo-mark {
-    width: 170px;
-    height: 170px;
+    width: 205px;
+    height: 205px;
   }
 
   .brand-text span {
-    font-size: clamp(43px,5.2vw,64px);
+    font-size: clamp(44px, 5.4vw, 70px);
+  }
+
+  .brand-text small {
+    font-size: 17px;
   }
 
   .nav-links {
@@ -1583,7 +1588,7 @@ footer {
   }
 
   .round-diamond-image img {
-    width: min(100%,260px);
+    width: min(100%, 260px);
   }
 
   .fancy-image img {
@@ -1612,12 +1617,12 @@ footer {
   }
 
   .logo-mark {
-    width: 145px;
-    height: 145px;
+    width: 170px;
+    height: 170px;
   }
 
   .brand-text span {
-    font-size: clamp(40px,5vw,55px);
+    font-size: clamp(38px, 5.2vw, 57px);
   }
 
   .brand-text small {
@@ -1656,7 +1661,7 @@ footer {
   }
 
   .round-diamond-image img {
-    width: min(100%,230px);
+    width: min(100%, 230px);
   }
 
   .fancy-image-row {
@@ -1710,31 +1715,29 @@ footer {
 
   .brand {
     flex-direction: column;
-
-    gap: 5px;
+    gap: 4px;
 
     width: 100%;
-
     justify-content: center;
   }
 
   .logo-mark {
-    width: 125px;
-    height: 125px;
+    width: 160px;
+    height: 160px;
   }
 
   .brand-text span {
-    font-size: clamp(34px,7vw,49px);
+    font-size: clamp(36px, 7.5vw, 50px);
 
-    line-height: 0.98;
+    line-height: 1;
     letter-spacing: -0.5px;
   }
 
   .brand-text small {
-    font-size: 13px;
+    font-size: 14px;
     letter-spacing: 3px;
 
-    margin-top: 11px;
+    margin-top: 12px;
   }
 
   .nav-links {
@@ -1743,7 +1746,6 @@ footer {
     padding: 15px 0;
 
     justify-content: center;
-
     font-size: 10px;
   }
 
@@ -1752,7 +1754,7 @@ footer {
   }
 
   .hero h1 {
-    font-size: clamp(43px,9vw,65px);
+    font-size: clamp(43px, 9vw, 65px);
     line-height: 1.05;
   }
 
@@ -1783,7 +1785,7 @@ footer {
   }
 
   h2 {
-    font-size: clamp(39px,9vw,55px);
+    font-size: clamp(39px, 9vw, 55px);
   }
 
   .diamonds-section,
@@ -1807,13 +1809,13 @@ footer {
   }
 
   .round-diamond-image img {
-    width: min(100%,245px);
+    width: min(100%, 245px);
     max-height: 270px;
   }
 
   .fancy-image-row {
     grid-template-columns:
-      repeat(3,minmax(0,1fr));
+      repeat(3, minmax(0, 1fr));
 
     gap: 8px;
   }
@@ -1852,7 +1854,7 @@ footer {
   }
 
   .quote-inner > p {
-    font-size: clamp(38px,9vw,55px);
+    font-size: clamp(38px, 9vw, 55px);
   }
 
   .office-details div {
@@ -1883,12 +1885,12 @@ footer {
 @media (max-width: 390px) {
 
   .logo-mark {
-    width: 110px;
-    height: 110px;
+    width: 135px;
+    height: 135px;
   }
 
   .brand-text span {
-    font-size: 32px;
+    font-size: 33px;
   }
 
   .brand-text small {
