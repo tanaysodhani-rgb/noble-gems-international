@@ -1,9 +1,8 @@
 
 /* ============================================
    NOBLE GEMS INTERNATIONAL
-   NAVY & CHAMPAGNE GOLD DESIGN
-   EXTRA LARGE BRANDING
-   UPDATED CERTIFICATION SECTION
+   PREMIUM NAVY & CHAMPAGNE GOLD DESIGN
+   REFINED DIAMOND GALLERY
 ============================================ */
 
 :root {
@@ -23,12 +22,14 @@
   --text: #132945;
   --muted: #62758b;
 
-  --border: rgba(197,161,91,0.30);
-  --shadow: 0 16px 48px rgba(9,28,52,0.07);
+  --border: rgba(197, 161, 91, 0.30);
+  --shadow: 0 16px 48px rgba(9, 28, 52, 0.07);
 }
 
 
-/* GENERAL */
+/* ============================================
+   GENERAL
+============================================ */
 
 * {
   margin: 0;
@@ -77,7 +78,9 @@ textarea:focus-visible {
 }
 
 
-/* TYPOGRAPHY */
+/* ============================================
+   TYPOGRAPHY
+============================================ */
 
 h1,
 h2,
@@ -95,7 +98,7 @@ h3 {
 }
 
 h2 {
-  font-size: clamp(42px,5vw,72px);
+  font-size: clamp(42px, 5vw, 72px);
   line-height: 1.04;
   font-weight: 600;
   letter-spacing: -1px;
@@ -132,7 +135,9 @@ h2 {
 }
 
 
-/* HERO */
+/* ============================================
+   HERO BACKGROUND
+============================================ */
 
 .hero {
   position: relative;
@@ -142,12 +147,12 @@ h2 {
   background:
     radial-gradient(
       circle at 84% 31%,
-      rgba(197,161,91,0.10),
+      rgba(197, 161, 91, 0.10),
       transparent 30%
     ),
     radial-gradient(
       circle at 68% 12%,
-      rgba(197,161,91,0.16),
+      rgba(197, 161, 91, 0.16),
       transparent 32%
     ),
     linear-gradient(
@@ -167,13 +172,15 @@ h2 {
   bottom: 8%;
   width: 240px;
   height: 240px;
-  border: 1px solid rgba(197,161,91,0.17);
+  border: 1px solid rgba(197, 161, 91, 0.17);
   border-radius: 50%;
   pointer-events: none;
 }
 
 
-/* LARGE BRANDING */
+/* ============================================
+   LARGE COMPANY BRANDING
+============================================ */
 
 .navbar {
   position: relative;
@@ -208,7 +215,6 @@ h2 {
 
   width: fit-content;
   max-width: 100%;
-
   color: var(--navy);
 }
 
@@ -232,7 +238,7 @@ h2 {
 .brand-text span {
   display: block;
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(48px,5.8vw,88px);
+  font-size: clamp(48px, 5.8vw, 88px);
   font-weight: 700;
   line-height: 0.96;
   letter-spacing: -1.6px;
@@ -251,7 +257,9 @@ h2 {
 }
 
 
-/* NAVIGATION */
+/* ============================================
+   NAVIGATION
+============================================ */
 
 .nav-links {
   display: flex;
@@ -259,9 +267,10 @@ h2 {
   justify-content: center;
   flex-wrap: wrap;
   gap: 30px;
-  width: 100%;
 
+  width: 100%;
   padding: 14px 0;
+
   border-top: 1px solid var(--border);
 
   color: var(--navy-light);
@@ -295,7 +304,9 @@ h2 {
 }
 
 
-/* HERO CONTENT */
+/* ============================================
+   HERO CONTENT
+============================================ */
 
 .hero-content {
   position: relative;
@@ -309,7 +320,7 @@ h2 {
 }
 
 .hero h1 {
-  font-size: clamp(48px,6.1vw,83px);
+  font-size: clamp(48px, 6.1vw, 83px);
   line-height: 1.04;
   letter-spacing: -1.5px;
   max-width: 1100px;
@@ -330,7 +341,9 @@ h2 {
 }
 
 
-/* BUTTONS */
+/* ============================================
+   BUTTONS
+============================================ */
 
 .button {
   display: inline-flex;
@@ -359,7 +372,7 @@ h2 {
   background: var(--navy);
   color: white;
   border: 1px solid var(--navy);
-  box-shadow: 0 12px 25px rgba(9,28,52,0.13);
+  box-shadow: 0 12px 25px rgba(9, 28, 52, 0.13);
 }
 
 .primary:hover {
@@ -385,7 +398,9 @@ h2 {
 }
 
 
-/* HERO STATISTICS */
+/* ============================================
+   HERO STATS
+============================================ */
 
 .hero-stats {
   display: flex;
@@ -423,7 +438,9 @@ h2 {
 }
 
 
-/* TICKER */
+/* ============================================
+   MOVING TICKER
+============================================ */
 
 .ticker {
   overflow: hidden;
@@ -451,12 +468,19 @@ h2 {
 }
 
 @keyframes tickerScroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 
-/* ABOUT */
+/* ============================================
+   ABOUT US
+============================================ */
 
 .about-section {
   display: grid;
@@ -485,7 +509,9 @@ h2 {
 }
 
 
-/* DIAMOND RANGE */
+/* ============================================
+   DIAMOND RANGE
+============================================ */
 
 .diamonds-section {
   padding: 100px 7% 105px;
@@ -502,9 +528,11 @@ h2 {
 
 .diamond-grid {
   display: grid;
+
   grid-template-columns:
-    minmax(0,1fr)
-    minmax(0,2fr);
+    minmax(0, 1fr)
+    minmax(0, 2fr);
+
   gap: 23px;
   margin-top: 48px;
   align-items: stretch;
@@ -525,7 +553,7 @@ h2 {
 
 .diamond-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 25px 60px rgba(9,28,52,0.11);
+  box-shadow: 0 25px 60px rgba(9, 28, 52, 0.11);
 }
 
 .diamond-card-content {
@@ -569,14 +597,16 @@ h2 {
 }
 
 
-/* ROUND DIAMOND */
+/* ============================================
+   IMPROVED ROUND DIAMOND
+============================================ */
 
 .round-card {
   background:
     radial-gradient(
-      circle at 50% 77%,
-      rgba(197,161,91,0.09),
-      transparent 48%
+      circle at 50% 70%,
+      rgba(197, 161, 91, 0.07),
+      transparent 58%
     ),
     var(--ivory);
 }
@@ -585,79 +615,167 @@ h2 {
   display: flex;
   justify-content: center;
   align-items: center;
+
   flex: 1;
-  margin-top: 30px;
+
+  width: 100%;
   min-width: 0;
+
+  margin-top: 28px;
+  padding: 0;
 }
 
 .round-diamond-image img {
   display: block;
-  width: min(100%,290px);
+
+  width: min(100%, 320px);
   height: auto;
-  max-height: 320px;
+
+  max-height: 350px;
+
   object-fit: contain;
-  border: none;
+
   background: transparent;
+  border: none;
+
   padding: 0;
+  margin: auto;
+
   mix-blend-mode: multiply;
 }
 
 
-/* FANCY SHAPE DIAMONDS */
+/* ============================================
+   IMPROVED FANCY DIAMOND GALLERY
+============================================ */
 
 .fancy-card {
   background: #fcfbf7;
 }
 
+/* Three equal columns, nine images */
+
 .fancy-image-row {
   display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
-  gap: 12px;
-  margin-top: 28px;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  column-gap: 20px;
+  row-gap: 22px;
+
+  margin-top: 32px;
+
+  align-items: start;
 }
 
+/* Individual shapes have no boxes or backgrounds */
+
 .fancy-image {
-  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 12px 6px 9px;
-  background: #f3f0e9;
-  border: 1px solid rgba(9,28,52,0.06);
-  border-radius: 4px;
 
-  transition:
-    background 0.25s ease,
-    transform 0.25s ease;
-}
+  min-width: 0;
 
-.fancy-image:hover {
-  background: #ece4d3;
-  transform: translateY(-2px);
-}
+  padding: 0;
+  margin: 0;
 
-.fancy-image img {
-  display: block;
-  width: 100%;
-  height: 100px;
-  object-fit: contain;
+  background: transparent;
   border: none;
-  mix-blend-mode: multiply;
-}
+  box-shadow: none;
 
-.fancy-image span {
-  display: block;
-  margin-top: 8px;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.5px;
-  color: var(--navy);
   text-align: center;
 }
 
+/* Equal visual area for each diamond */
 
-/* SPECIFIC REQUIREMENTS */
+.fancy-image-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 140px;
+
+  min-width: 0;
+
+  background: transparent;
+  border: none;
+
+  overflow: hidden;
+}
+
+/* Bigger image area, original proportions */
+
+.fancy-image-frame img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: contain;
+  object-position: center;
+
+  background: transparent;
+
+  border: none;
+  padding: 0;
+  margin: 0;
+
+  mix-blend-mode: multiply;
+
+  transition: transform 0.3s ease;
+}
+
+/* Subtle image hover */
+
+.fancy-image:hover img {
+  transform: scale(1.06);
+}
+
+/* Consistent labels */
+
+.fancy-image figcaption {
+  display: block;
+
+  margin-top: 9px;
+
+  font-family: 'Manrope', sans-serif;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.7px;
+
+  color: var(--navy);
+
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Fine gold line under label */
+
+.fancy-image figcaption::after {
+  content: "";
+
+  display: block;
+
+  width: 23px;
+  height: 1px;
+
+  background: var(--gold);
+
+  margin: 7px auto 0;
+}
+
+
+/* ============================================
+   SPECIFIC REQUIREMENTS
+============================================ */
 
 .specific-requirement-text {
   margin-top: 55px;
@@ -686,10 +804,14 @@ h2 {
   display: inline-flex;
   align-items: center;
   gap: 14px;
+
   margin-top: 26px;
+
   font-size: 13px;
   font-weight: 800;
+
   color: var(--navy);
+
   border-bottom: 1px solid var(--gold);
   padding-bottom: 7px;
 }
@@ -709,7 +831,7 @@ h2 {
 
 
 /* ============================================
-   UPDATED CERTIFICATION SECTION
+   CERTIFICATION
 ============================================ */
 
 .certification-section {
@@ -724,12 +846,13 @@ h2 {
 
 .cert-grid {
   display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
   gap: 22px;
   margin-top: 45px;
 }
-
-/* Three matching cards */
 
 .cert-card {
   display: flex;
@@ -748,6 +871,7 @@ h2 {
   border-radius: 5px;
 
   padding: 34px 30px;
+
   box-shadow: var(--shadow);
 
   transition:
@@ -759,31 +883,39 @@ h2 {
 .cert-card:hover {
   transform: translateY(-4px);
   border-color: var(--gold);
-  box-shadow: 0 22px 55px rgba(9,28,52,0.10);
+  box-shadow: 0 22px 55px rgba(9, 28, 52, 0.10);
 }
 
 .cert-index {
   display: block;
+
   font-size: 10px;
   font-weight: 800;
+
   color: var(--gold-dark);
+
   letter-spacing: 1.3px;
   margin-bottom: 20px;
 }
 
 .cert-card h3 {
   font-family: 'Manrope', sans-serif;
+
   font-size: 48px;
   font-weight: 800;
+
   line-height: 1.15;
   color: var(--navy);
+
   margin-bottom: 7px;
 }
 
 .cert-full-name {
   font-size: 14px;
   line-height: 1.6;
+
   font-weight: 700;
+
   color: var(--muted);
   min-height: 44px;
 }
@@ -796,16 +928,20 @@ h2 {
 .cert-description {
   font-size: 14px;
   line-height: 1.85;
+
   color: var(--muted);
+
   margin-bottom: 26px;
 }
 
-/* Official verification links */
+
+/* OFFICIAL VERIFICATION LINKS */
 
 .cert-verify-link {
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   gap: 10px;
 
   margin-top: auto;
@@ -817,8 +953,10 @@ h2 {
   border-radius: 3px;
 
   font-family: 'Manrope', sans-serif;
+
   font-size: 12px;
   font-weight: 800;
+
   letter-spacing: 0.2px;
 
   transition:
@@ -842,10 +980,10 @@ h2 {
 
 .cert-information {
   margin-top: 33px;
-
   padding: 33px 36px;
 
   background: #f5f0e5;
+
   border-left: 3px solid var(--gold);
   border-radius: 3px;
 }
@@ -853,7 +991,9 @@ h2 {
 .cert-information-heading {
   display: flex;
   align-items: center;
+
   gap: 14px;
+
   margin-bottom: 15px;
 }
 
@@ -865,6 +1005,7 @@ h2 {
 .cert-information h3 {
   font-size: 30px;
   font-weight: 700;
+
   line-height: 1.2;
   color: var(--navy);
 }
@@ -874,6 +1015,7 @@ h2 {
   margin-top: 12px;
 
   color: var(--muted);
+
   font-size: 15px;
   line-height: 1.9;
 }
@@ -886,20 +1028,19 @@ h2 {
   margin-top: 18px;
 }
 
-/* Small independent laboratory disclaimer */
-
 .cert-disclaimer {
   max-width: 1050px;
   margin-top: 25px;
 
   font-size: 12px;
   line-height: 1.85;
+
   color: #788494;
 }
 
 
 /* ============================================
-   DIAMOND REQUEST SECTION
+   DIAMOND REQUEST
 ============================================ */
 
 .request-section {
@@ -909,12 +1050,15 @@ h2 {
     #102b49 58%,
     #18395b 100%
   );
+
   padding: 110px 7%;
 }
 
 .request-layout {
   display: grid;
+
   grid-template-columns: 0.85fr 1.15fr;
+
   gap: 75px;
   align-items: start;
 }
@@ -925,7 +1069,7 @@ h2 {
 
 .request-intro h2 {
   color: white;
-  font-size: clamp(42px,4.5vw,65px);
+  font-size: clamp(42px, 4.5vw, 65px);
 }
 
 .request-intro .heading-accent {
@@ -934,67 +1078,90 @@ h2 {
 
 .request-intro > p {
   margin-top: 25px;
+
   color: #c7d2df;
   font-size: 17px;
 }
 
 .request-highlight {
   margin-top: 50px;
+
   border-left: 2px solid var(--gold);
   padding: 10px 0 10px 24px;
 }
 
 .request-highlight span {
   color: var(--gold-light);
+
   font-size: 11px;
   font-weight: 800;
+
   letter-spacing: 2px;
 }
 
 .request-highlight p {
   color: #c7d2df;
+
   margin-top: 10px;
   font-size: 15px;
 }
 
 
-/* REQUEST FORM */
+/* ============================================
+   REQUEST FORM
+============================================ */
 
 .request-form {
   background: white;
+
   border-radius: 6px;
+
   padding: 38px;
-  box-shadow: 0 28px 65px rgba(0,0,0,0.15);
+
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.15);
 }
 
 .request-form label {
   display: block;
+
   color: var(--navy);
+
   font-size: 11px;
   font-weight: 800;
+
   letter-spacing: 1.1px;
   text-transform: uppercase;
+
   margin-bottom: 19px;
 }
 
 .form-two-columns {
   display: grid;
-  grid-template-columns: repeat(2,minmax(0,1fr));
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
   gap: 17px;
 }
 
 .request-form input,
 .request-form textarea {
   display: block;
+
   width: 100%;
   min-width: 0;
+
   margin-top: 8px;
   padding: 14px 15px;
+
   border-radius: 3px;
+
   border: 1px solid #dfe3e8;
   background: #f7f8fa;
+
   font-size: 13px;
   font-weight: 500;
+
   color: var(--navy);
   outline: none;
 
@@ -1030,7 +1197,9 @@ h2 {
 }
 
 
-/* OFFICE NETWORK */
+/* ============================================
+   OFFICE NETWORK
+============================================ */
 
 .offices-section {
   padding: 110px 7%;
@@ -1039,7 +1208,9 @@ h2 {
 
 .office-layout {
   display: grid;
+
   grid-template-columns: 0.95fr 1.05fr;
+
   gap: 24px;
   margin-top: 45px;
 }
@@ -1053,19 +1224,24 @@ h2 {
 
   padding: 37px;
   border-radius: 5px;
+
   color: white;
 }
 
 .office-label {
   color: var(--gold-light);
+
   font-size: 11px;
   letter-spacing: 2px;
+
   font-weight: 800;
 }
 
 .office-panel h3 {
   font-size: 52px;
+
   color: white;
+
   margin-top: 10px;
   margin-bottom: 20px;
 }
@@ -1082,8 +1258,11 @@ h2 {
 .office-details div {
   display: flex;
   justify-content: space-between;
+
   gap: 22px;
+
   padding: 15px 0;
+
   border-top: 1px solid rgba(255,255,255,0.17);
 }
 
@@ -1106,18 +1285,24 @@ h2 {
 
 .approach-card {
   background: white;
+
   padding: 25px 29px;
+
   border: 1px solid var(--border);
   border-radius: 5px;
+
   box-shadow: var(--shadow);
 }
 
 .approach-number {
   display: block;
+
   font-size: 10px;
   font-weight: 800;
+
   letter-spacing: 1.5px;
   color: var(--gold-dark);
+
   margin-bottom: 7px;
 }
 
@@ -1128,18 +1313,21 @@ h2 {
 
 .approach-card p {
   margin-top: 7px;
+
   color: var(--muted);
   font-size: 14px;
 }
 
 
-/* BRAND QUOTE */
+/* ============================================
+   BRAND QUOTE
+============================================ */
 
 .quote-section {
   background:
     radial-gradient(
       circle at 80% 50%,
-      rgba(197,161,91,0.12),
+      rgba(197, 161, 91, 0.12),
       transparent 40%
     ),
     var(--deep-navy);
@@ -1155,17 +1343,23 @@ h2 {
 
 .quote-symbol {
   display: block;
+
   color: var(--gold-light);
+
   font-family: 'Cormorant Garamond', serif;
+
   font-size: 100px;
   line-height: 0.6;
 }
 
 .quote-inner > p {
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(38px,5.3vw,70px);
+
+  font-size: clamp(38px, 5.3vw, 70px);
+
   line-height: 1.12;
   font-weight: 600;
+
   margin-top: 20px;
 }
 
@@ -1177,19 +1371,24 @@ h2 {
 .quote-divider {
   height: 2px;
   width: 65px;
+
   background: var(--gold);
+
   margin: 32px 0 20px;
 }
 
 .quote-credit {
   font-size: 11px;
   font-weight: 800;
+
   color: #d7dddf;
   letter-spacing: 2px;
 }
 
 
-/* ADDITIONAL SOURCING */
+/* ============================================
+   ADDITIONAL SOURCING
+============================================ */
 
 .additional-section {
   padding-top: 110px;
@@ -1198,8 +1397,10 @@ h2 {
 
 .network-intro {
   max-width: 950px;
+
   margin-top: 25px;
   margin-bottom: 38px;
+
   color: var(--muted);
   font-size: 17px;
 }
@@ -1210,14 +1411,19 @@ h2 {
 
 .network-grid {
   display: grid;
-  grid-template-columns: repeat(2,minmax(0,1fr));
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
   gap: 21px;
 }
 
 .network-card {
   background: white;
+
   border: 1px solid var(--border);
   border-radius: 5px;
+
   padding: 30px;
   box-shadow: var(--shadow);
 
@@ -1233,22 +1439,28 @@ h2 {
 
 .network-location {
   display: block;
+
   font-size: 10px;
   letter-spacing: 1.5px;
+
   font-weight: 800;
   color: var(--gold-dark);
+
   margin-bottom: 14px;
 }
 
 .network-card h3 {
   font-size: 32px;
+
   color: var(--navy);
   font-weight: 700;
+
   margin-bottom: 12px;
 }
 
 .network-card p {
   font-size: 14px;
+
   color: var(--muted);
   line-height: 1.9;
 }
@@ -1259,8 +1471,10 @@ h2 {
 
 .network-card a {
   color: var(--navy-light);
+
   text-decoration: underline;
   text-decoration-color: var(--gold);
+
   text-underline-offset: 4px;
 }
 
@@ -1269,10 +1483,13 @@ h2 {
 }
 
 
-/* CONTACT */
+/* ============================================
+   CONTACT
+============================================ */
 
 .contact-section {
   padding: 110px 7%;
+
   background: linear-gradient(
     145deg,
     #f0ede5 0%,
@@ -1282,13 +1499,16 @@ h2 {
 
 .contact-layout {
   display: grid;
+
   grid-template-columns: 0.9fr 1.1fr;
+
   gap: 75px;
   align-items: start;
 }
 
 .contact-intro > p {
   margin-top: 25px;
+
   font-size: 17px;
   color: var(--muted);
 }
@@ -1299,20 +1519,24 @@ h2 {
 
 .contact-box {
   background: white;
+
   border-radius: 5px;
   border: 1px solid var(--border);
+
   padding: 36px;
   box-shadow: var(--shadow);
 }
 
 .contact-box h3 {
   color: var(--navy);
+
   font-size: 37px;
   margin-bottom: 22px;
 }
 
 .contact-detail {
   padding: 17px 0;
+
   border-bottom: 1px solid #e8e9e5;
 }
 
@@ -1322,10 +1546,13 @@ h2 {
 
 .contact-detail span {
   display: block;
+
   font-size: 10px;
   letter-spacing: 1.3px;
+
   font-weight: 800;
   color: var(--gold-dark);
+
   margin-bottom: 7px;
 }
 
@@ -1333,6 +1560,7 @@ h2 {
 .contact-detail p {
   color: var(--navy);
   font-size: 15px;
+
   overflow-wrap: anywhere;
 }
 
@@ -1341,7 +1569,9 @@ h2 {
 }
 
 
-/* MAP */
+/* ============================================
+   MAP
+============================================ */
 
 .map-section {
   background: white;
@@ -1354,11 +1584,12 @@ h2 {
 }
 
 .map-heading h2 {
-  font-size: clamp(42px,5vw,65px);
+  font-size: clamp(42px, 5vw, 65px);
 }
 
 .map-heading > p:last-child {
   color: var(--muted);
+
   font-size: 16px;
   margin-top: 15px;
 }
@@ -1366,14 +1597,18 @@ h2 {
 .map-section iframe {
   display: block;
   width: 100%;
+
   filter: saturate(75%);
 }
 
 
-/* FOOTER */
+/* ============================================
+   FOOTER
+============================================ */
 
 footer {
   padding: 55px 7% 25px;
+
   background: var(--deep-navy);
   color: white;
 }
@@ -1381,14 +1616,18 @@ footer {
 .footer-main {
   display: flex;
   justify-content: space-between;
+
   gap: 40px;
   align-items: flex-start;
+
   padding-bottom: 40px;
 }
 
 .footer-company strong {
   display: block;
+
   font-family: 'Cormorant Garamond', serif;
+
   font-size: 32px;
   font-weight: 600;
 }
@@ -1402,6 +1641,7 @@ footer {
 .footer-links {
   display: flex;
   flex-wrap: wrap;
+
   gap: 20px;
   margin-top: 12px;
 }
@@ -1409,8 +1649,10 @@ footer {
 .footer-links a {
   font-size: 11px;
   font-weight: 800;
+
   letter-spacing: 1px;
   text-transform: uppercase;
+
   color: var(--gold-light);
 }
 
@@ -1421,9 +1663,12 @@ footer {
 .footer-bottom {
   display: flex;
   justify-content: space-between;
+
   gap: 25px;
   padding-top: 20px;
+
   border-top: 1px solid rgba(255,255,255,0.12);
+
   color: #98acb8;
   font-size: 11px;
 }
@@ -1445,7 +1690,7 @@ footer {
   }
 
   .brand-text span {
-    font-size: clamp(44px,5.4vw,70px);
+    font-size: clamp(44px, 5.4vw, 70px);
   }
 
   .brand-text small {
@@ -1457,11 +1702,16 @@ footer {
   }
 
   .round-diamond-image img {
-    width: min(100%,260px);
+    width: min(100%, 270px);
   }
 
-  .fancy-image img {
-    height: 90px;
+  .fancy-image-frame {
+    height: 125px;
+  }
+
+  .fancy-image-row {
+    column-gap: 15px;
+    row-gap: 18px;
   }
 
   .cert-card {
@@ -1495,7 +1745,7 @@ footer {
   }
 
   .brand-text span {
-    font-size: clamp(38px,5.2vw,57px);
+    font-size: clamp(38px, 5.2vw, 57px);
   }
 
   .brand-text small {
@@ -1534,19 +1784,16 @@ footer {
   }
 
   .round-diamond-image img {
-    width: min(100%,230px);
+    width: min(100%, 240px);
   }
 
   .fancy-image-row {
-    gap: 8px;
+    column-gap: 10px;
+    row-gap: 18px;
   }
 
-  .fancy-image {
-    padding: 8px 4px;
-  }
-
-  .fancy-image img {
-    height: 85px;
+  .fancy-image-frame {
+    height: 105px;
   }
 
   .cert-grid {
@@ -1577,7 +1824,9 @@ footer {
 
   .hero {
     min-height: auto;
+
     padding: 16px 5% 65px;
+
     border-left: 6px solid var(--navy);
   }
 
@@ -1596,6 +1845,7 @@ footer {
   .brand {
     flex-direction: column;
     gap: 4px;
+
     width: 100%;
     justify-content: center;
   }
@@ -1606,7 +1856,8 @@ footer {
   }
 
   .brand-text span {
-    font-size: clamp(36px,7.5vw,50px);
+    font-size: clamp(36px, 7.5vw, 50px);
+
     line-height: 1;
     letter-spacing: -0.5px;
   }
@@ -1619,7 +1870,9 @@ footer {
 
   .nav-links {
     gap: 10px 17px;
+
     padding: 15px 0;
+
     justify-content: center;
     font-size: 10px;
   }
@@ -1629,7 +1882,7 @@ footer {
   }
 
   .hero h1 {
-    font-size: clamp(43px,9vw,65px);
+    font-size: clamp(43px, 9vw, 65px);
     line-height: 1.05;
   }
 
@@ -1644,8 +1897,10 @@ footer {
 
   .hero-stats div {
     border: none;
+
     padding: 0;
     margin: 0;
+
     width: calc(50% - 10px);
   }
 
@@ -1658,7 +1913,7 @@ footer {
   }
 
   h2 {
-    font-size: clamp(39px,9vw,55px);
+    font-size: clamp(39px, 9vw, 55px);
   }
 
   .diamonds-section,
@@ -1682,28 +1937,30 @@ footer {
   }
 
   .round-diamond-image img {
-    width: min(100%,245px);
-    max-height: 270px;
+    width: min(100%, 270px);
+    max-height: 300px;
   }
+
+  /* Keep the fancy shapes in three columns */
 
   .fancy-image-row {
-    grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 8px;
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    column-gap: 9px;
+    row-gap: 22px;
+
+    margin-top: 27px;
   }
 
-  .fancy-image {
-    padding: 10px 4px 8px;
+  .fancy-image-frame {
+    height: 110px;
   }
 
-  .fancy-image img {
-    height: 85px;
+  .fancy-image figcaption {
+    font-size: 10px;
+    letter-spacing: 0.2px;
   }
-
-  .fancy-image span {
-    font-size: 9px;
-  }
-
-  /* Certification cards stack vertically */
 
   .cert-grid {
     grid-template-columns: 1fr;
@@ -1762,7 +2019,7 @@ footer {
   }
 
   .quote-inner > p {
-    font-size: clamp(38px,9vw,55px);
+    font-size: clamp(38px, 9vw, 55px);
   }
 
   .office-details div {
@@ -1815,12 +2072,17 @@ footer {
     width: 100%;
   }
 
-  .fancy-image img {
-    height: 70px;
+  .fancy-image-row {
+    column-gap: 6px;
+    row-gap: 18px;
   }
 
-  .fancy-image span {
-    font-size: 8px;
+  .fancy-image-frame {
+    height: 85px;
+  }
+
+  .fancy-image figcaption {
+    font-size: 9px;
   }
 
   .cert-card {
@@ -1852,7 +2114,7 @@ footer {
   .diamond-card,
   .cert-card,
   .network-card,
-  .fancy-image,
+  .fancy-image-frame img,
   .cert-verify-link {
     transition: none;
   }
