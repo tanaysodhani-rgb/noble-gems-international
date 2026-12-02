@@ -1,12 +1,9 @@
 
 /* ============================================
    NOBLE GEMS INTERNATIONAL
-   NAVY & CHAMPAGNE GOLD DESIGN
-   VERSION 12
+   NAVY & CHAMPAGNE GOLD
+   VERSION 13
 ============================================ */
-
-
-/* GENERAL */
 
 :root {
   --navy: #091c34;
@@ -24,6 +21,8 @@
   --border: rgba(197, 161, 91, 0.30);
   --shadow: 0 16px 48px rgba(9, 28, 52, 0.07);
 }
+
+/* GENERAL */
 
 * {
   margin: 0;
@@ -75,7 +74,6 @@ textarea:focus-visible {
   outline: 3px solid var(--gold);
   outline-offset: 3px;
 }
-
 
 /* TYPOGRAPHY */
 
@@ -131,7 +129,6 @@ h2 {
   margin-top: 20px;
 }
 
-
 /* HERO */
 
 .hero {
@@ -171,7 +168,6 @@ h2 {
   border-radius: 50%;
   pointer-events: none;
 }
-
 
 /* DESKTOP HEADER */
 
@@ -245,9 +241,7 @@ h2 {
   color: var(--gold-dark);
 }
 
-
 /* NAVIGATION */
-/* Slightly tighter spacing for Family Network */
 
 .nav-links {
   display: flex;
@@ -307,7 +301,6 @@ h2 {
   background: var(--cream);
 }
 
-
 /* HERO CONTENT */
 
 .hero-content {
@@ -341,7 +334,6 @@ h2 {
   margin-top: 28px;
   margin-bottom: 35px;
 }
-
 
 /* BUTTONS */
 
@@ -396,7 +388,6 @@ h2 {
   gap: 14px;
 }
 
-
 /* HERO STATS */
 
 .hero-stats {
@@ -434,8 +425,7 @@ h2 {
   font-weight: 700;
 }
 
-
-/* MOVING TICKER */
+/* TICKER */
 
 .ticker {
   overflow: hidden;
@@ -466,14 +456,12 @@ h2 {
   from {
     transform: translateX(0);
   }
-
   to {
     transform: translateX(-50%);
   }
 }
 
-
-/* ABOUT US */
+/* ABOUT */
 
 .about-section {
   display: grid;
@@ -500,7 +488,6 @@ h2 {
   color: var(--navy);
   font-weight: 700;
 }
-
 
 /* DIAMOND RANGE */
 
@@ -577,7 +564,6 @@ h2 {
   font-weight: 800;
 }
 
-
 /* ROUND DIAMOND */
 
 .round-card {
@@ -614,8 +600,7 @@ h2 {
   mix-blend-mode: multiply;
 }
 
-
-/* FANCY DIAMOND GALLERY */
+/* FANCY SHAPE GALLERY */
 
 .fancy-card {
   background: #fcfbf7;
@@ -696,7 +681,6 @@ h2 {
   margin: 7px auto 0;
 }
 
-
 /* CLICKABLE DIAMONDS */
 
 .diamond-zoom-trigger {
@@ -732,7 +716,6 @@ h2 {
   outline-offset: 4px;
   border-radius: 4px;
 }
-
 
 /* SPECIFIC REQUIREMENTS */
 
@@ -783,7 +766,6 @@ h2 {
 .text-link:hover span {
   transform: translateX(5px);
 }
-
 
 /* CERTIFICATION */
 
@@ -896,7 +878,6 @@ h2 {
   color: var(--gold-light);
 }
 
-
 /* GRADING INFORMATION */
 
 .cert-information {
@@ -950,8 +931,7 @@ h2 {
   color: #788494;
 }
 
-
-/* DIAMOND REQUEST */
+/* REQUEST SECTION */
 
 .request-section {
   background: linear-gradient(
@@ -1007,7 +987,6 @@ h2 {
   margin-top: 10px;
   font-size: 15px;
 }
-
 
 /* REQUEST FORM */
 
@@ -1080,6 +1059,31 @@ h2 {
   font-size: 20px;
 }
 
+/* NEW: WHATSAPP ENQUIRY GUIDANCE */
+
+.form-explainer,
+.form-privacy {
+  font-size: 12px;
+  line-height: 1.75;
+  color: var(--muted);
+  margin-top: 13px;
+}
+
+.form-explainer strong {
+  color: var(--navy);
+}
+
+.form-privacy a {
+  color: var(--navy);
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
+
+.form-privacy a:hover {
+  color: var(--gold-dark);
+}
 
 /* OFFICE NETWORK */
 
@@ -1096,7 +1100,11 @@ h2 {
 }
 
 .office-panel {
-  background: linear-gradient(145deg, #091c34 0%, #18395b 100%);
+  background: linear-gradient(
+    145deg,
+    #091c34 0%,
+    #18395b 100%
+  );
   padding: 37px;
   border-radius: 5px;
   color: white;
@@ -1178,7 +1186,6 @@ h2 {
   font-size: 14px;
 }
 
-
 /* BRAND QUOTE */
 
 .quote-section {
@@ -1226,8 +1233,7 @@ h2 {
   letter-spacing: 2px;
 }
 
-
-/* ADDITIONAL SOURCING / FAMILY NETWORK */
+/* FAMILY NETWORK */
 
 .additional-section {
   padding-top: 110px;
@@ -1306,8 +1312,7 @@ h2 {
   color: var(--gold-dark);
 }
 
-
-/* INSTAGRAM ICONS */
+/* INSTAGRAM */
 
 .network-company-heading {
   display: flex;
@@ -1355,12 +1360,15 @@ h2 {
   padding: 0;
 }
 
-
 /* CONTACT */
 
 .contact-section {
   padding: 110px 7%;
-  background: linear-gradient(145deg, #f0ede5 0%, #f6f5ee 100%);
+  background: linear-gradient(
+    145deg,
+    #f0ede5 0%,
+    #f6f5ee 100%
+  );
 }
 
 .contact-layout {
@@ -1390,12 +1398,12 @@ h2 {
 
 .contact-box h3 {
   color: var(--navy);
-  font-size: 37px;
+  font-size: 41px;
   margin-bottom: 22px;
 }
 
 .contact-detail {
-  padding: 17px 0;
+  padding: 20px 0;
   border-bottom: 1px solid #e8e9e5;
 }
 
@@ -1405,24 +1413,31 @@ h2 {
 
 .contact-detail span {
   display: block;
-  font-size: 10px;
-  letter-spacing: 1.3px;
+  font-size: 13px;
+  letter-spacing: 1.2px;
   font-weight: 800;
   color: var(--gold-dark);
-  margin-bottom: 7px;
+  margin-bottom: 9px;
 }
 
-.contact-detail a,
+.contact-detail a {
+  color: var(--navy);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
 .contact-detail p {
   color: var(--navy);
-  font-size: 15px;
+  font-size: 17px;
+  line-height: 1.85;
   overflow-wrap: anywhere;
 }
 
 .contact-detail a:hover {
   color: var(--gold-dark);
 }
-
 
 /* MAP */
 
@@ -1452,6 +1467,59 @@ h2 {
   filter: saturate(75%);
 }
 
+/* NEW PRIVACY POLICY */
+
+.privacy-section {
+  padding: 90px 7% 100px;
+  background: var(--ivory);
+  border-top: 1px solid var(--border);
+}
+
+.privacy-section h2 {
+  font-size: clamp(42px, 5vw, 65px);
+}
+
+.privacy-updated {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 14px;
+}
+
+.privacy-content {
+  max-width: 950px;
+  margin-top: 30px;
+  padding: 35px 40px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  box-shadow: var(--shadow);
+}
+
+.privacy-content h3 {
+  font-size: 26px;
+  line-height: 1.2;
+  color: var(--navy);
+  margin: 27px 0 8px;
+}
+
+.privacy-content h3:first-of-type {
+  margin-top: 23px;
+}
+
+.privacy-content p {
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+
+.privacy-content a {
+  color: var(--navy);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
 
 /* FOOTER */
 
@@ -1514,7 +1582,6 @@ footer {
 .footer-bottom a {
   color: var(--gold-light);
 }
-
 
 /* FLOATING CONTACT */
 
@@ -1602,7 +1669,6 @@ footer {
   font-weight: 800;
 }
 
-
 /* SMALL BACK TO TOP */
 
 .back-to-top {
@@ -1610,13 +1676,11 @@ footer {
   right: 36px;
   bottom: 91px;
   z-index: 899;
-
   display: flex;
   align-items: center;
   justify-content: center;
   width: 30px;
   height: 30px;
-
   background: var(--navy);
   color: var(--gold-light);
   border: 1px solid var(--gold);
@@ -1645,7 +1709,6 @@ footer {
   background: var(--navy-light);
 }
 
-
 /* DIAMOND LIGHTBOX */
 
 body.lightbox-open {
@@ -1656,11 +1719,9 @@ body.lightbox-open {
   position: fixed;
   inset: 0;
   z-index: 2000;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   padding: 65px 80px;
   background: rgba(5, 15, 29, 0.96);
   color: white;
@@ -1687,7 +1748,7 @@ body.lightbox-open {
   object-fit: contain;
   background: transparent;
   border-radius: 4px;
-  box-shadow: 0 10px 45px rgba(0, 0, 0, 0.20);
+  box-shadow: 0 10px 45px rgba(0,0,0,0.20);
 }
 
 .lightbox-content h3 {
@@ -1712,13 +1773,11 @@ body.lightbox-open {
   right: 25px;
   width: 45px;
   height: 45px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: transparent;
-  border: 1px solid rgba(226, 200, 142, 0.5);
+  border: 1px solid rgba(226,200,142,0.5);
   border-radius: 50%;
   color: var(--gold-light);
   font-size: 32px;
@@ -1727,26 +1786,22 @@ body.lightbox-open {
 }
 
 .lightbox-close:hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(255,255,255,0.08);
 }
 
 .lightbox-arrow {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-
   width: 47px;
   height: 47px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(226, 200, 142, 0.4);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(226,200,142,0.4);
   border-radius: 50%;
   color: var(--gold-light);
-
   font-family: Georgia, serif;
   font-size: 38px;
   font-weight: 400;
@@ -1754,7 +1809,7 @@ body.lightbox-open {
 }
 
 .lightbox-arrow:hover {
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(255,255,255,0.14);
 }
 
 .lightbox-prev {
@@ -1765,13 +1820,11 @@ body.lightbox-open {
   right: 20px;
 }
 
-
 /* SCROLL ANIMATIONS */
 
 .js-motion .reveal {
   opacity: 0;
   transform: translateY(16px);
-
   transition:
     opacity 0.65s ease,
     transform 0.65s ease;
@@ -1782,8 +1835,7 @@ body.lightbox-open {
   transform: translateY(0);
 }
 
-
-/* SMALLER DESKTOP */
+/* RESPONSIVE: SMALLER DESKTOP */
 
 @media (max-width: 1200px) {
 
@@ -1823,11 +1875,9 @@ body.lightbox-open {
   .cert-card {
     padding: 28px 24px;
   }
-
 }
 
-
-/* TABLET */
+/* RESPONSIVE: TABLETS */
 
 @media (max-width: 1000px) {
 
@@ -1922,11 +1972,9 @@ body.lightbox-open {
     font-size: 9px;
     letter-spacing: 0.7px;
   }
-
 }
 
-
-/* MOBILE */
+/* RESPONSIVE: MOBILE */
 
 @media (max-width: 700px) {
 
@@ -2003,7 +2051,7 @@ body.lightbox-open {
     display: block;
     width: 100%;
     padding: 13px 17px;
-    border-bottom: 1px solid rgba(197, 161, 91, 0.15);
+    border-bottom: 1px solid rgba(197,161,91,0.15);
   }
 
   .nav-links a:last-child {
@@ -2151,7 +2199,7 @@ body.lightbox-open {
     padding: 25px;
   }
 
-  /* FAMILY NETWORK */
+  /* NETWORK */
 
   .network-grid {
     grid-template-columns: 1fr;
@@ -2192,6 +2240,38 @@ body.lightbox-open {
     text-align: left;
   }
 
+  /* CONTACT READABILITY */
+
+  .contact-box h3 {
+    font-size: 36px;
+  }
+
+  .contact-detail span {
+    font-size: 12px;
+  }
+
+  .contact-detail a {
+    font-size: 17px;
+  }
+
+  .contact-detail p {
+    font-size: 16px;
+  }
+
+  /* PRIVACY */
+
+  .privacy-section {
+    padding: 70px 6% 75px;
+  }
+
+  .privacy-content {
+    padding: 25px 22px;
+  }
+
+  .privacy-content h3 {
+    font-size: 24px;
+  }
+
   /* FOOTER */
 
   .footer-main {
@@ -2219,7 +2299,7 @@ body.lightbox-open {
     width: 175px;
   }
 
-  /* SMALL BACK TO TOP */
+  /* BACK TO TOP */
 
   .back-to-top {
     right: 24px;
@@ -2260,9 +2340,7 @@ body.lightbox-open {
     top: 18px;
     right: 18px;
   }
-
 }
-
 
 /* VERY SMALL PHONES */
 
@@ -2319,11 +2397,9 @@ body.lightbox-open {
   .lightbox-content h3 {
     font-size: 25px;
   }
-
 }
 
-
-/* ACCESSIBILITY */
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -2353,53 +2429,4 @@ body.lightbox-open {
   .back-to-top {
     transition: none;
   }
-
-/* ============================================
-   CONTACT DETAILS - IMPROVED READABILITY
-============================================ */
-
-.contact-box h3 {
-  font-size: 41px;
 }
-
-.contact-detail span {
-  font-size: 13px;
-  letter-spacing: 1.2px;
-  margin-bottom: 9px;
-}
-
-.contact-detail a {
-  font-size: 19px;
-  font-weight: 600;
-  line-height: 1.7;
-}
-
-.contact-detail p {
-  font-size: 17px;
-  line-height: 1.85;
-}
-
-.contact-detail {
-  padding: 20px 0;
-}
-
-/* Mobile adjustments */
-
-@media (max-width: 700px) {
-  .contact-box h3 {
-    font-size: 36px;
-  }
-
-  .contact-detail span {
-    font-size: 12px;
-  }
-
-  .contact-detail a {
-    font-size: 17px;
-  }
-
-  .contact-detail p {
-    font-size: 16px;
-  }
-}
-
