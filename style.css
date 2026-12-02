@@ -2354,4 +2354,52 @@ body.lightbox-open {
     transition: none;
   }
 
+/* ============================================
+   CONTACT DETAILS - IMPROVED READABILITY
+============================================ */
+
+.contact-box h3 {
+  font-size: 41px;
 }
+
+.contact-detail span {
+  font-size: 13px;
+  letter-spacing: 1.2px;
+  margin-bottom: 9px;
+}
+
+.contact-detail a {
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.contact-detail p {
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.contact-detail {
+  padding: 20px 0;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 700px) {
+  .contact-box h3 {
+    font-size: 36px;
+  }
+
+  .contact-detail span {
+    font-size: 12px;
+  }
+
+  .contact-detail a {
+    font-size: 17px;
+  }
+
+  .contact-detail p {
+    font-size: 16px;
+  }
+}
+
